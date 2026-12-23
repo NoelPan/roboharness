@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="wine_bottle_red_main">
+  <asset>
+    <texture file="../../../turbosquid_objects/wine_bottle/label_wine.png" name="tex-wine_bottle_red_logo" type="2d" />
+    <material name="wine_bottle_red_logo" reflectance="0.5" texrepeat="1 1" texture="tex-wine_bottle_red_logo" texuniform="false" />
+    <mesh file="../../../turbosquid_objects/wine_bottle/visual/wine_bottle_red_logo_vis.msh" name="wine_bottle_red_logo_vis" scale="0.505 0.505 0.505" />
+    <texture file="../../../turbosquid_objects/wine_bottle/cork_texture.png" name="tex-wine_bottle_red_cork" type="2d" />
+    <material name="wine_bottle_red_cork" reflectance="0.5" texrepeat="1 1" texture="tex-wine_bottle_red_cork" texuniform="false" />
+    <mesh file="../../../turbosquid_objects/wine_bottle/visual/wine_bottle_red_cork_vis.msh" name="wine_bottle_red_cork_vis" scale="0.5 0.5 0.5" />
+    <material name="wine_bottle_red_main" reflectance="0.5" texrepeat="1 1" rgba="0.004 0.036 0.002 1" specular="0.5" />
+    <mesh file="../../../turbosquid_objects/wine_bottle/visual/wine_bottle_red_main_vis.msh" name="wine_bottle_red_main_vis" scale="0.5 0.5 0.5" />
+  </asset>
+  <worldbody>
+    <body name="object" pos="0 0 0">
+      <joint name="free" type="free" damping="0.0005" />
+      <inertial mass="0.35" pos="0.000192416598715794 -1.20286645809366e-05 0.056148631377796" quat="0.998376779672398 0.00189721057402864 -0.000630890795963652 -0.0569193146463873" diaginertia="0.000521144098666555 0.000519507851252967 5.77304001158519e-05" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="mesh" mesh="wine_bottle_red_main_vis" conaffinity="0" contype="0" group="1" material="wine_bottle_red_main" name="geom_0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="mesh" mesh="wine_bottle_red_cork_vis" conaffinity="0" contype="0" group="1" material="wine_bottle_red_cork" name="geom_1" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="mesh" mesh="wine_bottle_red_logo_vis" conaffinity="0" contype="0" group="1" material="wine_bottle_red_logo" name="geom_2" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.00000 -0.00000 0.03726" quat="0.00000 0.00000 0.00000 1.00000" size="0.01503 0.01503 0.03615" group="0" rgba="0 0 0 0" name="geom_3" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.00000 -0.00000 0.10286" quat="0.00000 0.00000 0.00000 1.00000" size="0.00520 0.00520 0.05518" group="0" rgba="0 0 0 0" name="geom_4" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.00000 -0.00000 0.08109" quat="0.50000 0.50000 -0.50000 0.50000" size="0.00700 0.01180 0.01180" group="0" rgba="0 0 0 0" name="geom_5" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00450 0.00000 0.10286" quat="0.00000 0.00000 0.00000 1.00000" size="0.00258 0.00258 0.05518" group="0" rgba="0 0 0 0" name="geom_6" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00381 -0.00246 0.10286" quat="0.00000 0.00000 0.00000 1.00000" size="0.00258 0.00258 0.05518" group="0" rgba="0 0 0 0" name="geom_7" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00223 -0.00390 0.10286" quat="0.00000 0.00000 0.00000 1.00000" size="0.00258 0.00258 0.05518" group="0" rgba="0 0 0 0" name="geom_8" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00012 -0.00478 0.10286" quat="0.00000 0.00000 0.00000 1.00000" size="0.00258 0.00258 0.05518" group="0" rgba="0 0 0 0" name="geom_9" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.00357 -0.00301 0.10286" quat="0.00000 0.70711 0.70711 0.00000" size="0.00258 0.00258 0.05518" group="0" rgba="0 0 0 0" name="geom_10" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.00384 -0.00096 0.10286" quat="0.00000 0.00000 1.00000 0.00000" size="0.00258 0.00258 0.05518" group="0" rgba="0 0 0 0" name="geom_11" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.00343 0.00314 0.10286" quat="0.00000 0.00000 0.00000 1.00000" size="0.00258 0.00258 0.05518" group="0" rgba="0 0 0 0" name="geom_12" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.00070 0.00424 0.10286" quat="0.00000 0.00000 1.00000 0.00000" size="0.00258 0.00258 0.05518" group="0" rgba="0 0 0 0" name="geom_13" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00272 0.00383 0.10286" quat="0.00000 0.00000 0.00000 1.00000" size="0.00258 0.00258 0.05518" group="0" rgba="0 0 0 0" name="geom_14" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.00000 -0.00000 0.09305" quat="0.50000 0.50000 -0.50000 0.50000" size="0.00700 0.00803 0.00803" group="0" rgba="0 0 0 0" name="geom_15" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.01730 -0.00000 0.03331" quat="0.00000 0.00000 1.00000 0.00000" size="0.00193 0.01055 0.02979" group="0" rgba="0 0 0 0" name="geom_16" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.01789 0.00000 0.03331" quat="0.00000 0.00000 1.00000 0.00000" size="0.00193 0.01055 0.02979" group="0" rgba="0 0 0 0" name="geom_17" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00086 0.01787 0.03331" quat="-0.00000 -0.72389 -0.68992 -0.00000" size="0.00193 0.01055 0.02979" group="0" rgba="0 0 0 0" name="geom_18" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.00024 -0.01789 0.03331" quat="-0.00000 -0.71183 -0.70235 -0.00000" size="0.00193 0.01055 0.02979" group="0" rgba="0 0 0 0" name="geom_19" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.01124 -0.01392 0.03331" quat="0.00000 -0.43119 0.90226 0.00000" size="0.00193 0.01055 0.02979" group="0" rgba="0 0 0 0" name="geom_20" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.01071 0.01433 0.03331" quat="0.00000 -0.89402 0.44802 0.00000" size="0.00193 0.01055 0.02979" group="0" rgba="0 0 0 0" name="geom_21" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.01210 0.01317 0.03331" quat="-0.00000 -0.91561 -0.40207 -0.00000" size="0.00193 0.01055 0.02979" group="0" rgba="0 0 0 0" name="geom_22" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.01363 -0.01158 0.03331" quat="0.00000 0.34482 0.93867 0.00000" size="0.00193 0.01055 0.02979" group="0" rgba="0 0 0 0" name="geom_23" />
+    </body>
+  </worldbody>
+  <compiler autolimits="true" inertiagrouprange="0 0" />
+</mujoco>

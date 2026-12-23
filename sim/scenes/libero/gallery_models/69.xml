@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="red_coffee_mug">
+  <asset>
+    <texture file="../gallery_textures/edac04691b7a8ca0e65c.png" name="tex-red_coffee_mug" type="2d" />
+    <material name="red_coffee_mug" reflectance="0.5" texrepeat="1 1" texture="tex-red_coffee_mug" texuniform="false" />
+    <mesh file="../../models/libero/turbosquid_objects/red_coffee_mug/visual/red_coffee_mug_vis.msh" name="red_coffee_mug_vis" scale="3.853678639 3.853678639 3.853678639" />
+  </asset>
+  <worldbody>
+    <body name="display_root">
+      <body name="object" pos="0 0 0">
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="mesh" mesh="red_coffee_mug_vis" conaffinity="0" contype="0" group="1" material="red_coffee_mug" name="geom_0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.05899981997 -0.0115995727 0.02027034964" quat="0.70711 0.00000 0.70711 0.00000" size="0.009672733385 0.09071559517 0.1035098083" group="0" rgba="0 0 0 0" name="geom_1" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.03021284053 -0.06578229437 0.2485622722" quat="0.01829 -0.94542 0.32085 0.05388" size="0.01352641202 0.07953992712 0.2557686513" group="0" rgba="0 0 0 0" name="geom_2" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.0597705557 -0.1340309431 0.2485622722" quat="0.04024 -0.70596 -0.70596 -0.04024" size="0.01352641202 0.07953992712 0.2557686513" group="0" rgba="0 0 0 0" name="geom_3" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.03942313248 0.02154206359 0.2485622722" quat="0.98871 -0.00790 0.05635 0.13863" size="0.01352641202 0.07953992712 0.2557686513" group="0" rgba="0 0 0 0" name="geom_4" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.02608940439 0.1089820319 0.2485622722" quat="0.80894 -0.03335 0.04610 0.58513" size="0.01352641202 0.07953992712 0.2557686513" group="0" rgba="0 0 0 0" name="geom_5" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.129714823 0.09449220024 0.2485622722" quat="0.05122 0.43474 0.89876 -0.02478" size="0.01352641202 0.07953992712 0.2557686513" group="0" rgba="0 0 0 0" name="geom_6" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.1821248525 -0.009480049453 0.2485622722" quat="0.05689 -0.02366 0.99810 0.00135" size="0.01352641202 0.07953992712 0.2557686513" group="0" rgba="0 0 0 0" name="geom_7" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.1475188183 -0.09591806133 0.2485622722" quat="0.38651 0.05247 0.02203 -0.92053" size="0.01352641202 0.07953992712 0.2557686513" group="0" rgba="0 0 0 0" name="geom_8" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.1420080579 0.004200509717 0.1942639402" quat="0.93181 -0.00000 0.36295 -0.00000" size="0.01125274163 0.0291723473 0.1319884934" group="0" rgba="0 0 0 0" name="geom_9" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.2109503687 0.004200509717 0.3635945796" quat="0.99869 0.00000 -0.05124 0.00000" size="0.01025078518 0.02666745618 0.07414477702" group="0" rgba="0 0 0 0" name="geom_10" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.1332216706 0.004200509717 0.4301476097" quat="0.75578 -0.00000 0.65483 -0.00000" size="0.01025078518 0.02666745618 0.07021402481" group="0" rgba="0 0 0 0" name="geom_11" contype="0" conaffinity="0" />
+      </body>
+    </body>
+  </worldbody>
+  <compiler autolimits="true" />
+</mujoco>

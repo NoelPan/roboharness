@@ -1,0 +1,3 @@
+{
+  "additional_info": "The wooden cabinet has three independent drawers: top, middle, and bottom. Use `cam_drawers` to locate 'wooden cabinet top drawer handle', 'wooden cabinet middle drawer handle', and 'wooden cabinet bottom drawer handle'. The three handles are stacked from top to bottom and pull open along world -Y with a maximum travel of about 16 cm. Open only one drawer at a time and re-locate after moving a drawer. The BBQ sauce bottle starts upright and the ketchup bottle starts lying horizontally. Both bottles must lie horizontally inside the drawers with their long axis aligned with drawer width (world X axis). Default assignment: BBQ sauce in the top drawer, ketchup in the middle drawer."
+}

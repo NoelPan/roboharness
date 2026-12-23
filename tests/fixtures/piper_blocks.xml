@@ -1,0 +1,27 @@
+<mujoco model="piper_blocks">
+  <include file="../../sim/scenes/template.xml"/>
+  <asset>
+    <material name="box_teal" rgba="0.08 0.50 0.56 1"/>
+  </asset>
+  <worldbody>
+    <body name="cube_red" pos="-0.20 0.35 0.785">
+      <freejoint/>
+      <geom name="cube_red" type="box" size="0.02 0.02 0.02" mass="0.035" rgba="0.88 0.06 0.06 1"/>
+    </body>
+    <body name="cube_green" pos="0 0.31 0.785">
+      <freejoint/>
+      <geom name="cube_green" type="box" size="0.02 0.02 0.02" mass="0.035" rgba="0.10 0.68 0.18 1"/>
+    </body>
+    <body name="cube_blue" pos="0.20 0.35 0.785">
+      <freejoint/>
+      <geom name="cube_blue" type="box" size="0.02 0.02 0.02" mass="0.035" rgba="0.08 0.24 0.9 1"/>
+    </body>
+    <body name="bin_square_teal" pos="0 0.19 0.765">
+      <geom name="bin_square_teal_floor" type="box" pos="0 0 0.005" size="0.10 0.085 0.005" material="box_teal"/>
+      <geom name="bin_square_teal_wall_left" type="box" pos="-0.095 0 0.035" size="0.005 0.085 0.025" material="box_teal"/>
+      <geom name="bin_square_teal_wall_right" type="box" pos="0.095 0 0.035" size="0.005 0.085 0.025" material="box_teal"/>
+      <geom name="bin_square_teal_wall_front" type="box" pos="0 -0.08 0.035" size="0.09 0.005 0.025" material="box_teal"/>
+      <geom name="bin_square_teal_wall_back" type="box" pos="0 0.08 0.035" size="0.09 0.005 0.025" material="box_teal"/>
+    </body>
+  </worldbody>
+</mujoco>

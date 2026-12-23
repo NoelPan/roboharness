@@ -1,0 +1,6 @@
+<mujoco model="template">
+  <include file="tabletop.xml"/>
+  <asset>
+    <model name="arm" file="models/arx_x5/x5.xml"/>
+  </asset>
+</mujoco>

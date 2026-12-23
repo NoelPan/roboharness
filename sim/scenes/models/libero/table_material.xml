@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <asset>
+    <texture file="textures/martin_novak_wood_table.png" type="cube" name="tex-table" />
+    <material name="table_texture" reflectance="0.0" shininess="0.0" specular="0.08" texrepeat="1 1" texture="tex-table" rgba="0.72 0.72 0.72 1" />
+  </asset>
+</mujocoinclude>

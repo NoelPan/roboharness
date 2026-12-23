@@ -1,0 +1,3 @@
+{
+  "additional_info": "The keyhole faces upward. Consider the current robot arm kinematics and gripper geometry to determine how to grasp the key so the arm can insert it into the keyhole."
+}

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="wooden_cabinet_bottom_handle">
+  <asset>
+    <texture file="../../../../articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/dark_fine_wood.png" name="tex-wooden_cabinet_bottom_handle" type="2d" />
+    <material name="wooden_cabinet_bottom_handle" reflectance="0.5" texrepeat="1 1" texture="tex-wooden_cabinet_bottom_handle" texuniform="false" />
+    <mesh file="../../../../articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/visual/wooden_cabinet_bottom_handle_vis.msh" name="wooden_cabinet_bottom_handle_vis" scale="0.05 0.05 0.05" />
+  </asset>
+  <worldbody>
+    <body name="object" pos="0 0 0">
+      <inertial mass="0.04" pos="-0.00293686815483438 -0.096997581793815 0.0413611302767547" quat="-0.00080420120389546 0.707238845443325 -0.00245543320527786 0.706969970793806" diaginertia="3.08022687210888e-05 2.83498441805204e-05 3.72108186792809e-06" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="mesh" mesh="wooden_cabinet_bottom_handle_vis" conaffinity="0" contype="0" group="1" material="wooden_cabinet_bottom_handle" name="geom_0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.00278 -0.10161 0.04114" quat="0.50000 0.50000 -0.50000 -0.50000" size="0.00770 0.00817 0.04445" group="0" rgba="0 0 0 0" name="geom_1" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.02916 -0.08348 0.04114" quat="0.70711 0.70711 0.00000 -0.00000" size="0.00507 0.00552 0.01057" group="0" rgba="0 0 0 0" name="geom_2" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.03560 -0.08348 0.04114" quat="0.70711 0.70711 0.00000 -0.00000" size="0.00507 0.00560 0.01057" group="0" rgba="0 0 0 0" name="geom_3" />
+    </body>
+  </worldbody>
+  <compiler autolimits="true" />
+</mujoco>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="yellow_book">
+  <asset>
+    <texture file="../gallery_textures/70a1d46727976f8fbd4a.png" name="tex-yellow_book" type="2d" />
+    <material name="yellow_book" reflectance="0.5" texrepeat="1 1" texture="tex-yellow_book" texuniform="false" />
+    <mesh file="../../models/libero/turbosquid_objects/yellow_book/visual/yellow_book_vis.msh" name="yellow_book_vis" scale="1.684816221 1.684816221 1.684816221" />
+  </asset>
+  <worldbody>
+    <body name="display_root" quat="0.7071067812 0 0 0.7071067812">
+      <body name="object" pos="0 0 0">
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="mesh" mesh="yellow_book_vis" conaffinity="0" contype="0" group="1" material="yellow_book" name="geom_0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.006907746506 0.0003369632442 0.2657376385" quat="0.00000 0.00000 1.00000 0.00000" size="0.04957571731 0.2058424218 0.2574399186" group="0" rgba="0 0 0 0" name="geom_1" contype="0" conaffinity="0" />
+      </body>
+    </body>
+  </worldbody>
+  <compiler autolimits="true" />
+</mujoco>

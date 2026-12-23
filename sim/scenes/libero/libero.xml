@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="libero_objects">
+  <include file="../tabletop.xml" />
+  <asset>
+    <model name="arm" file="../models/arx_x5/x5.xml" />
+    <model name="mug" file="../models/libero/mjcf/turbosquid_objects/red_coffee_mug/red_coffee_mug.xml" />
+    <model name="plate" file="../models/libero/mjcf/stable_scanned_objects/plate/plate.xml" />
+    <model name="book" file="../models/libero/mjcf/turbosquid_objects/yellow_book/yellow_book.xml" />
+  </asset>
+  <worldbody>
+    <frame pos="0 0.27 0.76784">
+      <attach model="mug" body="object" prefix="libero_mug_" />
+    </frame>
+    <frame pos="0.24 0.29 0.768514">
+      <attach model="plate" body="object" prefix="libero_plate_" />
+    </frame>
+    <frame pos="0.22 0.49 0.77941" quat="0.7071067812 0 0.7071067812 0">
+      <attach model="book" body="object" prefix="libero_book_" />
+    </frame>
+  </worldbody>
+</mujoco>

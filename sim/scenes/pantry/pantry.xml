@@ -1,0 +1,20 @@
+<mujoco model="pantry">
+  <include file="../tabletop.xml"/>
+  <include file="wooden_cabinet.xml"/>
+
+  <asset>
+    <model name="arm" file="../models/arx_x5/x5.xml"/>
+    <model name="bbq_sauce" file="../models/libero/mjcf/stable_hope_objects/bbq_sauce/bbq_sauce.xml"/>
+    <model name="ketchup" file="../models/libero/mjcf/stable_hope_objects/ketchup/ketchup.xml"/>
+  </asset>
+
+  <worldbody>
+    <camera name="cam_drawers" pos="0 -0.20 1.05" xyaxes="1 0 0 0 0.26 1" fovy="45"/>
+    <frame pos="-0.17 0.248 0.82064">
+      <attach model="bbq_sauce" body="object" prefix="libero_bbq_sauce_"/>
+    </frame>
+    <frame pos="0.165 0.245 0.78413" euler="0 0 1.570796327">
+      <attach model="ketchup" body="object" prefix="libero_ketchup_"/>
+    </frame>
+  </worldbody>
+</mujoco>

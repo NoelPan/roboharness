@@ -1,0 +1,123 @@
+<mujoco model="arx_x5">
+  <compiler angle="radian" meshdir="assets" />
+  <size nuser_cam="2" />
+  <default>
+    <default class="x5">
+      <joint armature="0.008" damping="0.15" />
+      <geom friction="0.5 0.005 0.0001" />
+      <default class="x5_visual">
+        <geom contype="0" conaffinity="0" group="2" material="arx_dark" />
+      </default>
+      <default class="x5_pad">
+        <!-- Match the compiled Piper finger pads. -->
+        <geom friction="1 0.005 0.0001" group="3" rgba="0 0 0 0"
+              priority="1" solimp="0.998 0.998 0.001" solref="0.004 1" />
+      </default>
+    </default>
+  </default>
+  <asset>
+    <!-- Lift the dark USD base color so link and finger details are visible in MuJoCo. -->
+    <material name="arx_dark" rgba="0.11 0.13 0.16 1" specular="0.5" shininess="0.55" />
+    <material name="arx_finger" rgba="0.36 0.39 0.43 1" specular="0.5" shininess="0.55" />
+    <material name="arx_light" rgba="0.89902 0.89902 0.89902 1" specular="0.4" shininess="0.5" />
+    <mesh name="base_link" file="base_link.stl" maxhullvert="64" />
+    <mesh name="link1" file="link1.stl" maxhullvert="64" />
+    <mesh name="link2" file="link2.stl" maxhullvert="64" />
+    <mesh name="link3" file="link3.stl" maxhullvert="64" />
+    <mesh name="link4" file="link4.stl" maxhullvert="64" />
+    <mesh name="link5" file="link5.stl" maxhullvert="64" />
+    <mesh name="link6" file="link6.stl" maxhullvert="64" />
+    <mesh name="camera_base" file="camera_base.stl" maxhullvert="64" />
+    <mesh name="link7" file="link7.stl" maxhullvert="64" />
+    <mesh name="link8" file="link8.stl" maxhullvert="64" />
+  </asset>
+  <worldbody>
+    <body name="base_link" childclass="x5" gravcomp="1">
+      <inertial mass="0.439949989" pos="-3.00009997e-05 3.05889989e-05 0.0273240004" quat="1 0 0 0" diaginertia="0.000169999999 0.000169999999 0.000159999996" />
+      <geom class="x5_visual" type="mesh" mesh="base_link" mass="0" />
+      <geom name="base_link_collision" type="mesh" mesh="base_link" group="3" rgba="0 0 0 0" />
+      <body name="link1" pos="0 0 0.0604999997" quat="1 0 0 0" gravcomp="1">
+        <joint name="joint1" axis="0 0 1" type="hinge" range="-9.99999945 9.99999945" />
+        <inertial mass="0.0669820011" pos="0.0054231002 -0.00802890025 0.0170859993" quat="0.923879564 0 0.382683426 0" diaginertia="6.99999946e-05 2.99999992e-05 9.00000014e-05" />
+        <geom class="x5_visual" type="mesh" mesh="link1" mass="0" />
+        <geom name="link1_collision" type="mesh" mesh="link1" group="3" rgba="0 0 0 0" />
+        <body name="link2" pos="0.0199999996 0 0.0399999991" quat="1 0 0 0" gravcomp="1">
+          <joint name="joint2" axis="0 1 0" type="hinge" range="-9.99999945 9.99999945" />
+          <inertial mass="1.07949996" pos="-0.132369995 0.00208520005 0.000105489999" quat="0.999999106 0.000214576125 -0.001287058 -0.000322718144" diaginertia="0.000509890553 0.0159900058 0.0160501041" />
+          <geom class="x5_visual" type="mesh" mesh="link2" mass="0" />
+          <geom name="link2_collision" type="mesh" mesh="link2" group="3" rgba="0 0 0 0" />
+          <body name="link3" pos="-0.263999999 0 0" quat="-3.61999014e-06 1 0 0" gravcomp="1">
+            <joint name="joint3" axis="0 1 0" type="hinge" range="-9.99999945 9.99999945" />
+            <inertial mass="0.545340002" pos="0.185310006 0.000683759979 -0.0516379997" quat="0.951342642 -0.304018348 -0.0488141105 -0.0117210597" diaginertia="0.000320578081 0.00422100164 0.00424842024" />
+            <geom class="x5_visual" type="mesh" mesh="link3" material="arx_light" mass="0" />
+            <geom name="link3_collision" type="mesh" mesh="link3" group="3" rgba="0 0 0 0" />
+            <body name="link4" pos="0.245000005 0 -0.0560000017" quat="1 0 0 0" gravcomp="1">
+              <joint name="joint4" axis="0 1 0" type="hinge" range="-9.99999945 9.99999945" />
+              <inertial mass="0.117140003" pos="0.0402310006 0.00448070001 -0.0353350006" quat="0.911287844 -0.0751532018 0.308689535 -0.261949211" diaginertia="0.000275642524 0.000212859784 7.14977141e-05" />
+              <geom class="x5_visual" type="mesh" mesh="link4" mass="0" />
+              <geom name="link4_collision" type="mesh" mesh="link4" group="3" rgba="0 0 0 0" />
+              <body name="link5" pos="0.0677499995 0.000500000024 -0.0864999965" quat="1 0 0 0" gravcomp="1">
+                <joint name="joint5" axis="0 0 1" type="hinge" range="-9.99999945 9.99999945" />
+                <inertial mass="0.634880006" pos="0.00361200003 -1.54549998e-05 0.055213999" quat="0.99818784 0 -0.0601752475 0" diaginertia="0.000838470529 0.000820000016 0.000251529389" />
+                <geom class="x5_visual" type="mesh" mesh="link5" mass="0" />
+                <geom name="link5_collision" type="mesh" mesh="link5" group="3" rgba="0 0 0 0" />
+                <body name="link6" pos="0.0289500002 0 0.0864999965" quat="-3.61999014e-06 -1 0 0" gravcomp="1">
+                  <joint name="joint6" axis="1 0 0" type="hinge" range="-3.13999982 3.13999982" />
+                  <inertial mass="0.440890014" pos="0.0416969992 2.43680006e-05 0.000144639998" quat="1 0 0 0" diaginertia="0.000380000012 0.000280000007 0.000500000024" />
+                  <geom class="x5_visual" type="mesh" mesh="link6" mass="0" />
+                  <geom name="link6_collision" type="mesh" mesh="link6" group="3" rgba="0 0 0 0" />
+                  <site name="tcp" pos="0.15007 0 -0.00144" xyaxes="0 1 0 0 0 1" size="0.003" rgba="0 0 0 0" />
+                  <camera name="wrist" pos="0.108 0 0.051" xyaxes="0 -1 0 1 0 1"
+                    resolution="640 480" sensorsize="0.020955 0.01571625" focal="0.013 0.013" user="0.0001 10" />
+                  <body name="camera_base" pos="0.057 0 0" quat="-3.61999014e-06 0 0 -1">
+                    <geom class="x5_visual" type="mesh" mesh="camera_base" mass="0" />
+                    <body name="camera" pos="-0.0274999999 0 0.0500000007" quat="-4.30471871e-08 -0.173664987 -7.5911375e-09 0.984804809">
+                      <geom class="x5_visual" type="box" size="0.013 0.045 0.013" pos="-0.0125 0 0" material="arx_light" mass="0" />
+                    </body>
+                  </body>
+                  <body name="link7" pos="0.0865700021 0.0248959996 -0.000243600007" quat="1 0 0 0" gravcomp="1">
+                    <joint name="joint7" axis="0 1 0" type="slide" range="0 0.0439999998" armature="0.001"
+                           solreflimit="0.004 1" solimplimit="0.9999 0.9999 0.0001" />
+                    <inertial mass="0.0647979975" pos="-0.000355219992 -0.00782699976 -0.00298830005" quat="1 0 0 0" diaginertia="1.99999995e-05 2.99999992e-05 2.99999992e-05" />
+                    <geom class="x5_visual" type="mesh" mesh="link7" material="arx_finger" mass="0" />
+                    <geom name="left_pad1" class="x5_pad" type="box" pos="0.063500002 -0.0229944177 -0.00119680772" size="0.0075000003 0.00149999931 0.00916396128" />
+                    <geom name="left_pad2" class="x5_pad" type="box" pos="0.0105 -0.005 0" size="0.0255 0.010 0.013" />
+                  </body>
+                  <body name="link8" pos="0.0865700021 -0.0249000005 -0.000243660004" quat="1 0 0 0" gravcomp="1">
+                    <joint name="joint8" axis="0 -1 0" type="slide" range="0 0.0439999998" armature="0.001"
+                           solreflimit="0.004 1" solimplimit="0.9999 0.9999 0.0001" />
+                    <inertial mass="0.0647979975" pos="-0.000355219992 0.00782770012 0.00242009992" quat="1 0 0 0" diaginertia="1.99999995e-05 2.99999992e-05 2.99999992e-05" />
+                    <geom class="x5_visual" type="mesh" mesh="link8" material="arx_finger" mass="0" />
+                    <geom name="right_pad1" class="x5_pad" type="box" pos="0.063500002 0.0229944177 -0.00119680725" size="0.0075000003 0.00149999931 0.00916396081" />
+                    <geom name="right_pad2" class="x5_pad" type="box" pos="0.0105 0.005 0" size="0.0255 0.010 0.013" />
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <contact>
+    <exclude body1="base_link" body2="link1" />
+    <exclude body1="link7" body2="link8" />
+  </contact>
+  <equality>
+    <joint joint1="joint8" joint2="joint7" polycoef="0 1 0 0 0"
+           solref="0.004 1" solimp="0.9999 0.9999 0.0001" />
+  </equality>
+  <actuator>
+    <position name="joint1" joint="joint1" kp="180" kv="12" forcerange="-100 100" ctrlrange="-9.99999945 9.99999945" />
+    <position name="joint2" joint="joint2" kp="180" kv="12" forcerange="-100 100" ctrlrange="-9.99999945 9.99999945" />
+    <position name="joint3" joint="joint3" kp="180" kv="12" forcerange="-100 100" ctrlrange="-9.99999945 9.99999945" />
+    <position name="joint4" joint="joint4" kp="100" kv="6" forcerange="-100 100" ctrlrange="-9.99999945 9.99999945" />
+    <position name="joint5" joint="joint5" kp="100" kv="6" forcerange="-100 100" ctrlrange="-9.99999945 9.99999945" />
+    <position name="joint6" joint="joint6" kp="100" kv="6" forcerange="-100 100" ctrlrange="-3.13999982 3.13999982" />
+    <!-- Simulation preset for 2 kg object payload; negative control provides closure preload. -->
+    <position name="gripper" joint="joint7" kp="850" kv="12" ctrlrange="-0.07 0.044" forcerange="-50 50" />
+  </actuator>
+  <keyframe>
+    <key name="home" qpos="0 0.8 -0.8 -0.7 0 0 0.030 0.030" ctrl="0 0.8 -0.8 -0.7 0 0 0.030" />
+  </keyframe>
+</mujoco>

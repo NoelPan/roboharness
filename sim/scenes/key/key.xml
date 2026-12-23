@@ -1,0 +1,86 @@
+<mujoco model="key">
+  <include file="../tabletop.xml"/>
+
+  <asset>
+    <model name="arm" file="../models/arx_x5/x5.xml"/>
+    <material name="key_silver" rgba="0.80 0.82 0.84 1" specular="0.55" shininess="0.55"/>
+    <material name="lock_body_bronze" rgba="0.47 0.25 0.13 1" specular="0.30" shininess="0.35"/>
+    <material name="lock_face_bronze" rgba="0.62 0.37 0.23 1" specular="0.34" shininess="0.45"/>
+
+    <!-- Convex parts of the cap, in mm. Each is reused for the opposite side.
+         The three vertex rings are the bottom, shoulder and bevel. -->
+    <mesh name="lock_cap_side" scale="0.001 0.001 0.001" vertex="
+          8.5000 -62.4240 0   14.8447 -61.2261 0   21.0334 -59.3851 0   27.0012 -56.9204 0
+          32.6854 -53.8578 0   38.0263 -50.2295 0   42.9677 -46.0736 0   47.4579 -41.4337 0
+          51.4495 -36.3586 0   54.9007 -30.9016 0   57.7753 -25.1200 0   60.0430 -19.0746 0
+          61.6800 -12.8288 0   62.6691 -6.4483 0   63.0000 0.0000 0   62.6691 6.4483 0
+          61.6800 12.8288 0   60.0430 19.0746 0   57.7753 25.1200 0   54.9007 30.9016 0
+          51.4495 36.3586 0   47.4579 41.4337 0   42.9677 46.0736 0   38.0263 50.2295 0
+          32.6854 53.8578 0   27.0012 56.9204 0   21.0334 59.3851 0   14.8447 61.2261 0
+          8.5000 62.4240 0
+          8.5000 -62.4240 17   14.8447 -61.2261 17   21.0334 -59.3851 17   27.0012 -56.9204 17
+          32.6854 -53.8578 17   38.0263 -50.2295 17   42.9677 -46.0736 17   47.4579 -41.4337 17
+          51.4495 -36.3586 17   54.9007 -30.9016 17   57.7753 -25.1200 17   60.0430 -19.0746 17
+          61.6800 -12.8288 17   62.6691 -6.4483 17   63.0000 0.0000 17   62.6691 6.4483 17
+          61.6800 12.8288 17   60.0430 19.0746 17   57.7753 25.1200 17   54.9007 30.9016 17
+          51.4495 36.3586 17   47.4579 41.4337 17   42.9677 46.0736 17   38.0263 50.2295 17
+          32.6854 53.8578 17   27.0012 56.9204 17   21.0334 59.3851 17   14.8447 61.2261 17
+          8.5000 62.4240 17
+          8.5000 -60.4049 20   14.6191 -59.2223 20   20.5856 -57.4215 20   26.3373 -55.0213 20
+          31.8140 -52.0468 20   36.9586 -48.5290 20   41.7174 -44.5046 20   46.0407 -40.0156 20
+          49.8835 -35.1089 20   53.2055 -29.8358 20   55.9721 -24.2512 20   58.1545 -18.4134 20
+          59.7298 -12.3834 20   60.6816 -6.2242 20   61.0000 0.0000 20   60.6816 6.2242 20
+          59.7298 12.3834 20   58.1545 18.4134 20   55.9721 24.2512 20   53.2055 29.8358 20
+          49.8835 35.1089 20   46.0407 40.0156 20   41.7174 44.5046 20   36.9586 48.5290 20
+          31.8140 52.0468 20   26.3373 55.0213 20   20.5856 57.4215 20   14.6191 59.2223 20
+          8.5000 60.4049 20
+    "/>
+    <mesh name="lock_cap_bridge" scale="0.001 0.001 0.001" vertex="
+          8.5000 2.2500 0   8.5000 62.4240 0   4.2500 62.8565 0   0.0000 63.0000 0
+          -4.2500 62.8565 0   -8.5000 62.4240 0   -8.5000 2.2500 0
+          8.5000 2.2500 17   8.5000 62.4240 17   4.2500 62.8565 17   0.0000 63.0000 17
+          -4.2500 62.8565 17   -8.5000 62.4240 17   -8.5000 2.2500 17
+          8.5000 2.2500 20   8.5000 60.4049 20   4.2500 60.8518 20   0.0000 61.0000 20
+          -4.2500 60.8518 20   -8.5000 60.4049 20   -8.5000 2.2500 20
+    "/>
+  </asset>
+
+  <default>
+    <default class="key_contact">
+      <geom condim="4" friction="1.5 0.03 0.0001" priority="1"
+            solref="0.008 1" solimp="0.95 0.99 0.001"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <!-- The bow is centered at the body origin. The blade points along local +Y. -->
+    <body name="key" pos="-0.184 0.304 0.765" euler="0 0 0.10">
+      <freejoint name="key_free"/>
+      <geom name="key_bow" class="key_contact" type="cylinder" size="0.012 0.0025" pos="0 0 0.0025"
+            material="key_silver" mass="0.014"/>
+      <geom name="key_blade" class="key_contact" type="box" size="0.0045 0.020 0.0015" pos="0 0.028 0.0025"
+            material="key_silver" mass="0.006"/>
+      <geom name="key_tooth_near" class="key_contact" type="box" size="0.003 0.003 0.0015" pos="0.0075 0.029 0.0025"
+            material="key_silver" mass="0.001"/>
+      <geom name="key_tooth_tip" class="key_contact" type="box" size="0.0025 0.003 0.0015" pos="0.007 0.043 0.0025"
+            material="key_silver" mass="0.001"/>
+    </body>
+
+    <!-- The cap pieces leave a 17 mm x 4.5 mm slot with a solid floor (1.5-2 mm clearance around the 15 mm x 3 mm blade). -->
+    <body name="lock" pos="0.160 0.245 0.765">
+      <freejoint name="lock_free"/>
+      <geom name="lock_base" type="cylinder" size="0.063 0.008" pos="0 0 0.008"
+            material="lock_body_bronze" mass="0.19"/>
+      <geom name="lock_slot_floor" type="box" size="0.0085 0.00225 0.0005" pos="0 0 0.0165"
+            rgba="0.045 0.026 0.016 1" mass="0.001"/>
+      <geom name="lock_cap_east" type="mesh" mesh="lock_cap_side" pos="0 0 0.016"
+            material="lock_face_bronze" mass="0.085"/>
+      <geom name="lock_cap_west" type="mesh" mesh="lock_cap_side" pos="0 0 0.016" quat="0 0 0 1"
+            material="lock_face_bronze" mass="0.085"/>
+      <geom name="lock_cap_north" type="mesh" mesh="lock_cap_bridge" pos="0 0 0.016"
+            material="lock_face_bronze" mass="0.025"/>
+      <geom name="lock_cap_south" type="mesh" mesh="lock_cap_bridge" pos="0 0 0.016" quat="0 0 0 1"
+            material="lock_face_bronze" mass="0.025"/>
+    </body>
+  </worldbody>
+</mujoco>

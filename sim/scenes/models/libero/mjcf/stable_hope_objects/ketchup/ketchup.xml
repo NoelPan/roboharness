@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="textured">
+  <asset>
+    <texture file="../../../stable_hope_objects/ketchup/texture_map.png" name="tex-textured" type="2d" />
+    <material name="textured" reflectance="0.5" texrepeat="1 1" texture="tex-textured" texuniform="false" />
+    <mesh file="../../../stable_hope_objects/ketchup/visual/textured_vis.msh" name="textured_vis" scale="0.01 0.01 0.01" />
+  </asset>
+  <worldbody>
+    <body name="object" pos="0 0 0">
+      <joint name="free" type="free" damping="0.0005" />
+      <inertial mass="0.25" pos="0.000418866146582027 -0.00898068950306509 0.000780131808524671" quat="0.499468936035684 0.499994478160386 -0.499786565001411 0.50074913198986" diaginertia="0.000434263018548328 0.000408474860996732 7.52835006477066e-05" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="mesh" mesh="textured_vis" conaffinity="0" contype="0" group="1" material="textured" name="geom_0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00045 -0.03935 0.00079" quat="0.50000 0.50000 0.50000 -0.50000" size="0.01695 0.02811 0.03307" group="0" rgba="0 0 0 0" name="geom_1" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00045 0.00369 0.00079" quat="0.50000 0.50000 -0.50000 -0.50000" size="0.01126 0.01834 0.02393" group="0" rgba="0 0 0 0" name="geom_2" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00045 0.02513 0.00079" quat="0.50000 0.50000 -0.50000 -0.50000" size="0.01126 0.01834 0.01869" group="0" rgba="0 0 0 0" name="geom_3" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00045 0.05471 0.00079" quat="0.00000 -0.00000 0.70711 -0.70711" size="0.01032 0.01414 0.01848" group="0" rgba="0 0 0 0" name="geom_4" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.01368 0.05471 0.00079" quat="0.70711 0.70711 0.00000 -0.00000" size="0.00292 0.00405 0.01848" group="0" rgba="0 0 0 0" name="geom_5" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.01322 0.05471 0.00079" quat="0.00000 0.00000 0.70711 0.70711" size="0.00315 0.00460 0.01848" group="0" rgba="0 0 0 0" name="geom_6" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00008 0.05471 -0.01554" quat="0.50000 -0.50000 0.50000 0.50000" size="0.00209 0.00685 0.01848" group="0" rgba="0 0 0 0" name="geom_7" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00002 0.05471 0.01682" quat="0.50000 -0.50000 0.50000 0.50000" size="0.00186 0.00740 0.01848" group="0" rgba="0 0 0 0" name="geom_8" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.01333 0.05471 0.00901" quat="0.70711 0.70711 0.00000 -0.00000" size="0.00259 0.00413 0.01848" group="0" rgba="0 0 0 0" name="geom_9" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.01333 0.05471 -0.00727" quat="0.00000 0.00000 0.70711 0.70711" size="0.00259 0.00392 0.01848" group="0" rgba="0 0 0 0" name="geom_10" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.01254 0.05471 -0.00799" quat="0.00000 0.00000 0.70711 0.70711" size="0.00259 0.00405 0.01848" group="0" rgba="0 0 0 0" name="geom_11" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.01259 0.05471 0.00929" quat="0.00000 0.00000 0.70711 0.70711" size="0.00259 0.00380 0.01848" group="0" rgba="0 0 0 0" name="geom_12" />
+    </body>
+  </worldbody>
+  <compiler autolimits="true" inertiagrouprange="0 0" />
+</mujoco>

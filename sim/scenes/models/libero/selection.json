@@ -1,0 +1,280 @@
+{
+  "original_selected_count": 81,
+  "removed": [
+    {
+      "number": 1,
+      "name": "水龙头",
+      "source_xml": "articulated_objects/basin_faucet.xml"
+    },
+    {
+      "number": 2,
+      "name": "灶旋钮底座",
+      "source_xml": "articulated_objects/flat_stove/stove_knob_base/stove_knob_base.xml"
+    },
+    {
+      "number": 3,
+      "name": "灶旋钮按钮",
+      "source_xml": "articulated_objects/flat_stove/stove_knob_button/stove_knob_button.xml"
+    },
+    {
+      "number": 4,
+      "name": "矮柜底座",
+      "source_xml": "articulated_objects/short_cabinet/base/base.xml"
+    },
+    {
+      "number": 5,
+      "name": "矮柜底座另一版",
+      "source_xml": "articulated_objects/short_cabinet/base/base_vis.xml"
+    },
+    {
+      "number": 6,
+      "name": "矮柜",
+      "source_xml": "articulated_objects/short_cabinet.xml"
+    },
+    {
+      "number": 7,
+      "name": "白柜",
+      "source_xml": "articulated_objects/white_cabinet.xml"
+    },
+    {
+      "number": 8,
+      "name": "木柜下层抽屉",
+      "source_xml": "articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom.xml"
+    },
+    {
+      "number": 16,
+      "name": "茶几座椅",
+      "source_xml": "scenes/coffee_table_seats/coffee_table_seats.xml"
+    },
+    {
+      "number": 17,
+      "name": "书桌",
+      "source_xml": "scenes/desk/desk.xml"
+    },
+    {
+      "number": 18,
+      "name": "落地灯",
+      "source_xml": "scenes/floor_lamp/floor_lamp.xml"
+    },
+    {
+      "number": 19,
+      "name": "冰箱背景",
+      "source_xml": "scenes/fridge/fridge.xml"
+    },
+    {
+      "number": 20,
+      "name": "厨房背景",
+      "source_xml": "scenes/kitchen_background/kitchen_background.xml"
+    },
+    {
+      "number": 21,
+      "name": "厨房锅背景",
+      "source_xml": "scenes/kitchen_background_pot/kitchen_background_pot.xml"
+    },
+    {
+      "number": 22,
+      "name": "厨房炉灶背景",
+      "source_xml": "scenes/kitchen_background_stove/kitchen_background_stove.xml"
+    },
+    {
+      "number": 23,
+      "name": "基础茶几环境",
+      "source_xml": "scenes/libero_coffee_table_base_style.xml"
+    },
+    {
+      "number": 24,
+      "name": "蓝色茶几环境",
+      "source_xml": "scenes/libero_coffee_table_blue_style.xml"
+    },
+    {
+      "number": 25,
+      "name": "基础地面环境",
+      "source_xml": "scenes/libero_floor_base_style.xml"
+    },
+    {
+      "number": 26,
+      "name": "蓝色地面环境",
+      "source_xml": "scenes/libero_floor_blue_style.xml"
+    },
+    {
+      "number": 27,
+      "name": "咖啡风地面环境",
+      "source_xml": "scenes/libero_floor_coffee_style.xml"
+    },
+    {
+      "number": 28,
+      "name": "厨房桌面环境",
+      "source_xml": "scenes/libero_kitchen_tabletop_base_style.xml"
+    },
+    {
+      "number": 29,
+      "name": "客厅桌面环境",
+      "source_xml": "scenes/libero_living_room_tabletop_base_style.xml"
+    },
+    {
+      "number": 30,
+      "name": "书房环境",
+      "source_xml": "scenes/libero_study_base_style.xml"
+    },
+    {
+      "number": 31,
+      "name": "基础桌面环境",
+      "source_xml": "scenes/libero_tabletop_base_style.xml"
+    },
+    {
+      "number": 32,
+      "name": "蓝色桌面环境",
+      "source_xml": "scenes/libero_tabletop_blue_style.xml"
+    },
+    {
+      "number": 33,
+      "name": "客厅背景",
+      "source_xml": "scenes/living_room/living_room.xml"
+    },
+    {
+      "number": 34,
+      "name": "客厅茶几",
+      "source_xml": "scenes/living_room_table/living_room_table.xml"
+    },
+    {
+      "number": 35,
+      "name": "办公室书架",
+      "source_xml": "scenes/office_book_shelf/office_book_shelf.xml"
+    },
+    {
+      "number": 36,
+      "name": "盆栽",
+      "source_xml": "scenes/plant/plant.xml"
+    },
+    {
+      "number": 37,
+      "name": "矮茶几",
+      "source_xml": "scenes/short_coffee_table/short_coffee_table.xml"
+    },
+    {
+      "number": 38,
+      "name": "书房背景",
+      "source_xml": "scenes/study_background/study_background.xml"
+    },
+    {
+      "number": 39,
+      "name": "书房挂画",
+      "source_xml": "scenes/study_wall_painting/study_wall_painting.xml"
+    },
+    {
+      "number": 40,
+      "name": "字母汤罐",
+      "source_xml": "stable_hope_objects/alphabet_soup/alphabet_soup.xml"
+    },
+    {
+      "number": 42,
+      "name": "黄油",
+      "source_xml": "stable_hope_objects/butter/butter.xml"
+    },
+    {
+      "number": 43,
+      "name": "巧克力布丁",
+      "source_xml": "stable_hope_objects/chocolate_pudding/chocolate_pudding.xml"
+    },
+    {
+      "number": 44,
+      "name": "饼干",
+      "source_xml": "stable_hope_objects/cookies/cookies.xml"
+    },
+    {
+      "number": 45,
+      "name": "奶油奶酪",
+      "source_xml": "stable_hope_objects/cream_cheese/cream_cheese.xml"
+    },
+    {
+      "number": 47,
+      "name": "芝士通心粉",
+      "source_xml": "stable_hope_objects/macaroni_and_cheese/macaroni_and_cheese.xml"
+    },
+    {
+      "number": 48,
+      "name": "牛奶",
+      "source_xml": "stable_hope_objects/milk/milk.xml"
+    },
+    {
+      "number": 49,
+      "name": "沙拉酱新版",
+      "source_xml": "stable_hope_objects/new_salad_dressing/new_salad_dressing.xml"
+    },
+    {
+      "number": 50,
+      "name": "橙汁",
+      "source_xml": "stable_hope_objects/orange_juice/orange_juice.xml"
+    },
+    {
+      "number": 51,
+      "name": "爆米花",
+      "source_xml": "stable_hope_objects/popcorn/popcorn.xml"
+    },
+    {
+      "number": 52,
+      "name": "沙拉酱",
+      "source_xml": "stable_hope_objects/salad_dressing/salad_dressing.xml"
+    },
+    {
+      "number": 53,
+      "name": "番茄酱罐",
+      "source_xml": "stable_hope_objects/tomato_sauce/tomato_sauce.xml"
+    },
+    {
+      "number": 54,
+      "name": "黑碗",
+      "source_xml": "stable_scanned_objects/akita_black_bowl/akita_black_bowl.xml"
+    },
+    {
+      "number": 55,
+      "name": "篮子",
+      "source_xml": "stable_scanned_objects/basket/basket.xml"
+    },
+    {
+      "number": 60,
+      "name": "简易架",
+      "source_xml": "stable_scanned_objects/simple_rack/simple_rack.xml"
+    },
+    {
+      "number": 65,
+      "name": "餐具组合",
+      "source_xml": "turbosquid_objects/dining_set_group/dining_set_group.xml"
+    },
+    {
+      "number": 66,
+      "name": "摩卡壶",
+      "source_xml": "turbosquid_objects/moka_pot/moka_pot.xml"
+    },
+    {
+      "number": 67,
+      "name": "摩卡壶把手",
+      "source_xml": "turbosquid_objects/moka_pot/moka_pot_handle.xml"
+    },
+    {
+      "number": 73,
+      "name": "完整酒架",
+      "source_xml": "turbosquid_objects/wine_rack/wine_rack.xml"
+    },
+    {
+      "number": 74,
+      "name": "酒架层板",
+      "source_xml": "turbosquid_objects/wine_rack/wine_rack_planes.xml"
+    },
+    {
+      "number": 75,
+      "name": "酒架支架",
+      "source_xml": "turbosquid_objects/wine_rack/wine_rack_stand.xml"
+    },
+    {
+      "number": 76,
+      "name": "小酒架支架",
+      "source_xml": "turbosquid_objects/wine_rack_stand/wine_rack_stand.xml"
+    },
+    {
+      "number": 79,
+      "name": "木托盘",
+      "source_xml": "turbosquid_objects/wooden_tray/wooden_tray.xml"
+    }
+  ]
+}

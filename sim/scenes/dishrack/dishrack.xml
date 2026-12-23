@@ -1,0 +1,26 @@
+<mujoco model="dishrack">
+  <include file="../tabletop.xml"/>
+
+  <asset>
+    <model name="arm" file="../models/arx_x5/x5.xml"/>
+    <model name="plate" file="../models/libero/mjcf/stable_scanned_objects/plate/plate.xml"/>
+    <model name="red_bowl" file="red_bowl.xml"/>
+    <model name="white_bowl" file="../models/libero/mjcf/stable_scanned_objects/white_bowl/white_bowl.xml"/>
+    <model name="drainer" file="../models/libero/mjcf/turbosquid_objects/bowl_drainer/bowl_drainer.xml"/>
+  </asset>
+
+  <worldbody>
+    <frame pos="0.140 0.225 0.768514">
+      <attach model="plate" body="object" prefix="libero_plate_"/>
+    </frame>
+    <frame pos="-0.182 0.222 0.76544">
+      <attach model="red_bowl" body="object" prefix="libero_red_bowl_"/>
+    </frame>
+    <frame pos="-0.072 0.294 0.76544">
+      <attach model="white_bowl" body="object" prefix="libero_white_bowl_"/>
+    </frame>
+    <frame pos="0.148 0.442 0.77202">
+      <attach model="drainer" body="object" prefix="libero_drainer_"/>
+    </frame>
+  </worldbody>
+</mujoco>

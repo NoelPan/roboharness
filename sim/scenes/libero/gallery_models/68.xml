@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="porcelain_mug">
+  <asset>
+    <texture file="../gallery_textures/12686c28f37e0fc6163c.png" name="tex-porcelain_mug" type="2d" />
+    <material name="porcelain_mug" reflectance="0.5" texrepeat="1 1" texture="tex-porcelain_mug" texuniform="false" />
+    <mesh file="../../models/libero/turbosquid_objects/porcelain_mug/visual/porcelain_mug_vis.msh" name="porcelain_mug_vis" scale="3.977359469 3.977359469 3.977359469" />
+  </asset>
+  <worldbody>
+    <body name="display_root">
+      <body name="object" pos="0 0 0">
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="mesh" mesh="porcelain_mug_vis" conaffinity="0" contype="0" group="1" material="porcelain_mug" name="geom_0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.2367722092 -0 0.2228116774" quat="0.00000 0.00000 1.00000 0.00000" size="0.0149548716 0.03169955497 0.07855284951" group="0" rgba="0 0 0 0" name="geom_1" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.1653786067 0 0.113832028" quat="0.50997 -0.00000 0.86019 -0.00000" size="0.0149548716 0.03169955497 0.07855284951" group="0" rgba="0 0 0 0" name="geom_2" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.1841517434 -0 0.3317913269" quat="0.46390 0.00000 -0.88589 0.00000" size="0.0149548716 0.03169955497 0.07855284951" group="0" rgba="0 0 0 0" name="geom_3" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.2258344706 -0.005846718419 0.3016827157" quat="0.00000 0.00000 1.00000 0.00000" size="0.009664983509 0.08603028531 0.1297016923" group="0" rgba="0 0 0 0" name="geom_4" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.05874559935 -0.006522869529 0.03022793196" quat="0.50000 -0.50000 0.50000 0.50000" size="0.02072204283 0.07397888612 0.07397888612" group="0" rgba="0 0 0 0" name="geom_5" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.1962826898 -0.01602875866 0.0950588913" quat="0.69215 0.69215 0.14468 -0.14468" size="0.005608076851 0.07513232036 0.08603028531" group="0" rgba="0 0 0 0" name="geom_6" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.1555943024 0.09720666541 0.0950588913" quat="0.68797 0.56492 0.42528 0.16339" size="0.005250114499 0.07421752768 0.07592779226" group="0" rgba="0 0 0 0" name="geom_7" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.1625149079 0.1240140682 0.3016827157" quat="0.00000 -0.42525 0.90508 0.00000" size="0.009664983509 0.08603028531 0.1297016923" group="0" rgba="0 0 0 0" name="geom_8" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.03492121613 0.1538442642 0.3016827157" quat="0.00000 -0.76965 0.63846 0.00000" size="0.009664983509 0.08603028531 0.1297016923" group="0" rgba="0 0 0 0" name="geom_9" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.04251797272 0.114030896 0.0950588913" quat="0.55326 0.33057 0.62508 0.44034" size="0.005608076851 0.07513232036 0.08603028531" group="0" rgba="0 0 0 0" name="geom_10" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.04530212435 0.05059201244 0.0950588913" quat="0.01588 -0.29770 -0.64138 0.70693" size="0.005608076851 0.07513232036 0.08603028531" group="0" rgba="0 0 0 0" name="geom_11" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.08718371955 0.0710754137 0.3016827157" quat="0.00000 -0.97400 0.22653 0.00000" size="0.009664983509 0.08603028531 0.1297016923" group="0" rgba="0 0 0 0" name="geom_12" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.09096221105 -0.07175156481 0.3016827157" quat="0.00000 -0.23315 0.97244 0.00000" size="0.009704757103 0.08603028531 0.1297016923" group="0" rgba="0 0 0 0" name="geom_13" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.06956401711 -0.05468869269 0.0950588913" quat="0.02182 -0.26310 0.65634 0.70677" size="0.005568303256 0.07501299958 0.07922900062" group="0" rgba="0 0 0 0" name="geom_14" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.03285298921 -0.1391280342 0.0950588913" quat="0.52881 -0.29653 0.64193 -0.46942" size="0.005608076851 0.07509254677 0.08229156741" group="0" rgba="0 0 0 0" name="geom_15" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.02569374217 -0.1588557372 0.3016827157" quat="-0.00000 -0.76567 -0.64323 -0.00000" size="0.009664983509 0.08603028531 0.1297016923" group="0" rgba="0 0 0 0" name="geom_16" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.165935437 -0.1291448619 0.3016827157" quat="0.00000 0.41049 0.91187 0.00000" size="0.009664983509 0.08603028531 0.1297016923" group="0" rgba="0 0 0 0" name="geom_17" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.1507419239 -0.1026556479 0.0950588913" quat="0.69053 -0.57176 0.41604 -0.15219" size="0.005608076851 0.07513232036 0.08603028531" group="0" rgba="0 0 0 0" name="geom_18" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.06081382628 -0.0950986649 0.03022793196" quat="0.50000 0.50000 -0.50000 -0.50000" size="0.01296619187 0.02072204283 0.06180816614" group="0" rgba="0 0 0 0" name="geom_19" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.1491112065 -0.0006761511097 0.03022793196" quat="0.70711 0.70711 0.00000 -0.00000" size="0.01431849409 0.02072204283 0.06534801607" group="0" rgba="0 0 0 0" name="geom_20" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.02084136362 -0.01674468336 0.03022793196" quat="0.70711 0.70711 0.00000 -0.00000" size="0.01431849409 0.02072204283 0.06534801607" group="0" rgba="0 0 0 0" name="geom_21" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.06081382628 0.07505277317 0.03022793196" quat="0.50000 0.50000 -0.50000 -0.50000" size="0.01296619187 0.02072204283 0.06180816614" group="0" rgba="0 0 0 0" name="geom_22" contype="0" conaffinity="0" />
+      </body>
+    </body>
+  </worldbody>
+  <compiler autolimits="true" />
+</mujoco>

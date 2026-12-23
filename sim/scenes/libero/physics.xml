@@ -1,0 +1,200 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="libero_native_physics">
+  <compiler angle="radian" autolimits="true" />
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10" gravity="0 0 -9.81" />
+  <include file="../models/libero/table_material.xml" />
+  <visual>
+    <global offwidth="960" offheight="720" />
+    <map znear="0.001" zfar="20" />
+  </visual>
+  <asset>
+    <model name="libero_09_asset" file="../models/libero/mjcf/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.xml" />
+    <texture name="label_09" type="2d" file="gallery_labels/09.png" />
+    <material name="label_09" texture="label_09" texuniform="false" />
+    <model name="libero_10_asset" file="../models/libero/mjcf/articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.xml" />
+    <texture name="label_10" type="2d" file="gallery_labels/10.png" />
+    <material name="label_10" texture="label_10" texuniform="false" />
+    <model name="libero_11_asset" file="../models/libero/mjcf/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.xml" />
+    <texture name="label_11" type="2d" file="gallery_labels/11.png" />
+    <material name="label_11" texture="label_11" texuniform="false" />
+    <model name="libero_12_asset" file="../models/libero/mjcf/articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.xml" />
+    <texture name="label_12" type="2d" file="gallery_labels/12.png" />
+    <material name="label_12" texture="label_12" texuniform="false" />
+    <model name="libero_13_asset" file="../models/libero/mjcf/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.xml" />
+    <texture name="label_13" type="2d" file="gallery_labels/13.png" />
+    <material name="label_13" texture="label_13" texuniform="false" />
+    <model name="libero_14_asset" file="../models/libero/mjcf/articulated_objects/wooden_cabinet.xml" />
+    <texture name="label_14" type="2d" file="gallery_labels/14.png" />
+    <material name="label_14" texture="label_14" texuniform="false" />
+    <model name="libero_15_asset" file="../models/libero/mjcf/scenes/black_book/black_book.xml" />
+    <texture name="label_15" type="2d" file="gallery_labels/15.png" />
+    <material name="label_15" texture="label_15" texuniform="false" />
+    <model name="libero_41_asset" file="../models/libero/mjcf/stable_hope_objects/bbq_sauce/bbq_sauce.xml" />
+    <texture name="label_41" type="2d" file="gallery_labels/41.png" />
+    <material name="label_41" texture="label_41" texuniform="false" />
+    <model name="libero_46_asset" file="../models/libero/mjcf/stable_hope_objects/ketchup/ketchup.xml" />
+    <texture name="label_46" type="2d" file="gallery_labels/46.png" />
+    <material name="label_46" texture="label_46" texuniform="false" />
+    <model name="libero_56_asset" file="../models/libero/mjcf/stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.xml" />
+    <texture name="label_56" type="2d" file="gallery_labels/56.png" />
+    <material name="label_56" texture="label_56" texuniform="false" />
+    <model name="libero_57_asset" file="../models/libero/mjcf/stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.xml" />
+    <texture name="label_57" type="2d" file="gallery_labels/57.png" />
+    <material name="label_57" texture="label_57" texuniform="false" />
+    <model name="libero_58_asset" file="../models/libero/mjcf/stable_scanned_objects/plate/plate.xml" />
+    <texture name="label_58" type="2d" file="gallery_labels/58.png" />
+    <material name="label_58" texture="label_58" texuniform="false" />
+    <model name="libero_59_asset" file="../models/libero/mjcf/stable_scanned_objects/red_bowl/red_bowl.xml" />
+    <texture name="label_59" type="2d" file="gallery_labels/59.png" />
+    <material name="label_59" texture="label_59" texuniform="false" />
+    <model name="libero_61_asset" file="../models/libero/mjcf/stable_scanned_objects/white_bowl/white_bowl.xml" />
+    <texture name="label_61" type="2d" file="gallery_labels/61.png" />
+    <material name="label_61" texture="label_61" texuniform="false" />
+    <model name="libero_62_asset" file="../models/libero/mjcf/turbosquid_objects/black_book/black_book.xml" />
+    <texture name="label_62" type="2d" file="gallery_labels/62.png" />
+    <material name="label_62" texture="label_62" texuniform="false" />
+    <model name="libero_63_asset" file="../models/libero/mjcf/turbosquid_objects/bowl_drainer/bowl_drainer.xml" />
+    <texture name="label_63" type="2d" file="gallery_labels/63.png" />
+    <material name="label_63" texture="label_63" texuniform="false" />
+    <model name="libero_64_asset" file="../models/libero/mjcf/turbosquid_objects/desk_caddy/desk_caddy.xml" />
+    <texture name="label_64" type="2d" file="gallery_labels/64.png" />
+    <material name="label_64" texture="label_64" texuniform="false" />
+    <model name="libero_68_asset" file="../models/libero/mjcf/turbosquid_objects/porcelain_mug/porcelain_mug.xml" />
+    <texture name="label_68" type="2d" file="gallery_labels/68.png" />
+    <material name="label_68" texture="label_68" texuniform="false" />
+    <model name="libero_69_asset" file="../models/libero/mjcf/turbosquid_objects/red_coffee_mug/red_coffee_mug.xml" />
+    <texture name="label_69" type="2d" file="gallery_labels/69.png" />
+    <material name="label_69" texture="label_69" texuniform="false" />
+    <model name="libero_70_asset" file="../models/libero/mjcf/turbosquid_objects/white_storage_box/white_storage_box.xml" />
+    <texture name="label_70" type="2d" file="gallery_labels/70.png" />
+    <material name="label_70" texture="label_70" texuniform="false" />
+    <model name="libero_71_asset" file="../models/libero/mjcf/turbosquid_objects/white_yellow_mug/white_yellow_mug.xml" />
+    <texture name="label_71" type="2d" file="gallery_labels/71.png" />
+    <material name="label_71" texture="label_71" texuniform="false" />
+    <model name="libero_72_asset" file="../models/libero/mjcf/turbosquid_objects/wine_bottle/wine_bottle.xml" />
+    <texture name="label_72" type="2d" file="gallery_labels/72.png" />
+    <material name="label_72" texture="label_72" texuniform="false" />
+    <model name="libero_77_asset" file="../models/libero/mjcf/turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.xml" />
+    <texture name="label_77" type="2d" file="gallery_labels/77.png" />
+    <material name="label_77" texture="label_77" texuniform="false" />
+    <model name="libero_78_asset" file="../models/libero/mjcf/turbosquid_objects/wooden_shelf/wooden_shelf.xml" />
+    <texture name="label_78" type="2d" file="gallery_labels/78.png" />
+    <material name="label_78" texture="label_78" texuniform="false" />
+    <model name="libero_80_asset" file="../models/libero/mjcf/turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.xml" />
+    <texture name="label_80" type="2d" file="gallery_labels/80.png" />
+    <material name="label_80" texture="label_80" texuniform="false" />
+    <model name="libero_81_asset" file="../models/libero/mjcf/turbosquid_objects/yellow_book/yellow_book.xml" />
+    <texture name="label_81" type="2d" file="gallery_labels/81.png" />
+    <material name="label_81" texture="label_81" texuniform="false" />
+  </asset>
+  <worldbody>
+    <light name="key" directional="true" pos="0 -1 3" dir="0 .3 -1" ambient=".2 .2 .2" diffuse=".6 .6 .6" />
+    <light name="fill" directional="true" pos="1 1 2" dir="-1 -1 -1" diffuse=".3 .3 .3" castshadow="false" />
+    <geom name="ground" type="plane" size="4 4 .1" rgba=".2 .23 .25 1" />
+    <geom name="table_top" type="box" size="1.5 1.85 0.025" pos="0 0 0.74" material="table_texture" friction="0.8 0.005 0.0001" />
+    <frame pos="-1.09722 1.59111 0.73303">
+      <attach model="libero_09_asset" body="object" prefix="libero_09_" />
+    </frame>
+    <geom name="label_09" type="box" size=".11 .03 .001" pos="-1.1 1.25 0.767" material="label_09" contype="0" conaffinity="0" />
+    <frame pos="-0.55334 1.49181 0.68689">
+      <attach model="libero_10_asset" body="object" prefix="libero_10_" />
+    </frame>
+    <geom name="label_10" type="box" size=".11 .03 .001" pos="-0.55 1.25 0.767" material="label_10" contype="0" conaffinity="0" />
+    <frame pos="0.00278 1.59111 0.66376">
+      <attach model="libero_11_asset" body="object" prefix="libero_11_" />
+    </frame>
+    <geom name="label_11" type="box" size=".11 .03 .001" pos="0 1.25 0.767" material="label_11" contype="0" conaffinity="0" />
+    <frame pos="0.54666 1.49181 0.61718">
+      <attach model="libero_12_asset" body="object" prefix="libero_12_" />
+    </frame>
+    <geom name="label_12" type="box" size=".11 .03 .001" pos="0.55 1.25 0.767" material="label_12" contype="0" conaffinity="0" />
+    <frame pos="1.10278 1.59111 0.59024">
+      <attach model="libero_13_asset" body="object" prefix="libero_13_" />
+    </frame>
+    <geom name="label_13" type="box" size=".11 .03 .001" pos="1.1 1.25 0.767" material="label_13" contype="0" conaffinity="0" />
+    <frame pos="-1.10394 0.898802852808 0.761413190162">
+      <attach model="libero_14_asset" body="object" prefix="libero_14_" />
+    </frame>
+    <geom name="label_14" type="box" size=".11 .03 .001" pos="-1.1 0.65 0.767" material="label_14" contype="0" conaffinity="0" />
+    <frame pos="-0.548880499629 0.930107993269 0.766000003788">
+      <attach model="libero_15_asset" body="object" prefix="libero_15_" />
+    </frame>
+    <geom name="label_15" type="box" size=".11 .03 .001" pos="-0.55 0.65 0.767" material="label_15" contype="0" conaffinity="0" />
+    <frame pos="0 0.9 0.82064">
+      <attach model="libero_41_asset" body="object" prefix="libero_41_" />
+    </frame>
+    <geom name="label_41" type="box" size=".11 .03 .001" pos="0 0.65 0.767" material="label_41" contype="0" conaffinity="0" />
+    <frame pos="0.54955 0.899615 0.78363">
+      <attach model="libero_46_asset" body="object" prefix="libero_46_" />
+    </frame>
+    <geom name="label_46" type="box" size=".11 .03 .001" pos="0.55 0.65 0.767" material="label_46" contype="0" conaffinity="0" />
+    <frame pos="1.01875358236 0.90104304183 0.7652">
+      <attach model="libero_56_asset" body="object" prefix="libero_56_" />
+    </frame>
+    <geom name="label_56" type="box" size=".11 .03 .001" pos="1.1 0.65 0.767" material="label_56" contype="0" conaffinity="0" />
+    <frame pos="-1.09999096147 0.299881614656 0.765344950636">
+      <attach model="libero_57_asset" body="object" prefix="libero_57_" />
+    </frame>
+    <geom name="label_57" type="box" size=".11 .03 .001" pos="-1.1 0.05 0.767" material="label_57" contype="0" conaffinity="0" />
+    <frame pos="-0.550817420237 0.299652366891 0.768513184865">
+      <attach model="libero_58_asset" body="object" prefix="libero_58_" />
+    </frame>
+    <geom name="label_58" type="box" size=".11 .03 .001" pos="-0.55 0.05 0.767" material="label_58" contype="0" conaffinity="0" />
+    <frame pos="0.000142168524537 0.300298793178 0.76544">
+      <attach model="libero_59_asset" body="object" prefix="libero_59_" />
+    </frame>
+    <geom name="label_59" type="box" size=".11 .03 .001" pos="0 0.05 0.767" material="label_59" contype="0" conaffinity="0" />
+    <frame pos="0.550142168525 0.300298793178 0.76544">
+      <attach model="libero_61_asset" body="object" prefix="libero_61_" />
+    </frame>
+    <geom name="label_61" type="box" size=".11 .03 .001" pos="0.55 0.05 0.767" material="label_61" contype="0" conaffinity="0" />
+    <frame pos="1.10047 0.31215 0.76383">
+      <attach model="libero_62_asset" body="object" prefix="libero_62_" />
+    </frame>
+    <geom name="label_62" type="box" size=".11 .03 .001" pos="1.1 0.05 0.767" material="label_62" contype="0" conaffinity="0" />
+    <frame pos="-1.10163607529 -0.305363256884 0.77202">
+      <attach model="libero_63_asset" body="object" prefix="libero_63_" />
+    </frame>
+    <geom name="label_63" type="box" size=".11 .03 .001" pos="-1.1 -0.55 0.767" material="label_63" contype="0" conaffinity="0" />
+    <frame pos="-0.55 -0.3 0.76461">
+      <attach model="libero_64_asset" body="object" prefix="libero_64_" />
+    </frame>
+    <geom name="label_64" type="box" size=".11 .03 .001" pos="-0.55 -0.55 0.767" material="label_64" contype="0" conaffinity="0" />
+    <frame pos="0.00235450785024 -0.298710538286 0.76361">
+      <attach model="libero_68_asset" body="object" prefix="libero_68_" />
+    </frame>
+    <geom name="label_68" type="box" size=".11 .03 .001" pos="0 -0.55 0.767" material="label_68" contype="0" conaffinity="0" />
+    <frame pos="0.549285268167 -0.299381132609 0.767839211953">
+      <attach model="libero_69_asset" body="object" prefix="libero_69_" />
+    </frame>
+    <geom name="label_69" type="box" size=".11 .03 .001" pos="0.55 -0.55 0.767" material="label_69" contype="0" conaffinity="0" />
+    <frame pos="1.09986 -0.3 0.764170384259">
+      <attach model="libero_70_asset" body="object" prefix="libero_70_" />
+    </frame>
+    <geom name="label_70" type="box" size=".11 .03 .001" pos="1.1 -0.55 0.767" material="label_70" contype="0" conaffinity="0" />
+    <frame pos="-1.09858550273 -0.900078618602 0.766097293274">
+      <attach model="libero_71_asset" body="object" prefix="libero_71_" />
+    </frame>
+    <geom name="label_71" type="box" size=".11 .03 .001" pos="-1.1 -1.15 0.767" material="label_71" contype="0" conaffinity="0" />
+    <frame pos="-0.550634653185 -0.900071066734 0.76489">
+      <attach model="libero_72_asset" body="object" prefix="libero_72_" />
+    </frame>
+    <geom name="label_72" type="box" size=".11 .03 .001" pos="-0.55 -1.15 0.767" material="label_72" contype="0" conaffinity="0" />
+    <frame pos="-0.00356 -0.916267147192 0.761413190162">
+      <attach model="libero_77_asset" body="object" prefix="libero_77_" />
+    </frame>
+    <geom name="label_77" type="box" size=".11 .03 .001" pos="0 -1.15 0.767" material="label_77" contype="0" conaffinity="0" />
+    <frame pos="0.54644 -0.916267147192 0.761413190162">
+      <attach model="libero_78_asset" body="object" prefix="libero_78_" />
+    </frame>
+    <geom name="label_78" type="box" size=".11 .03 .001" pos="0.55 -1.15 0.767" material="label_78" contype="0" conaffinity="0" />
+    <frame pos="1.09502 -0.916266531996 0.7658">
+      <attach model="libero_80_asset" body="object" prefix="libero_80_" />
+    </frame>
+    <geom name="label_80" type="box" size=".11 .03 .001" pos="1.1 -1.15 0.767" material="label_80" contype="0" conaffinity="0" />
+    <frame pos="-1.10164 -1.50008 0.76403">
+      <attach model="libero_81_asset" body="object" prefix="libero_81_" />
+    </frame>
+    <geom name="label_81" type="box" size=".11 .03 .001" pos="-1.1 -1.75 0.767" material="label_81" contype="0" conaffinity="0" />
+  </worldbody>
+</mujoco>

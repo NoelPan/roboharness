@@ -1,0 +1,63 @@
+<mujoco model="pen">
+  <include file="../tabletop.xml"/>
+
+  <asset>
+    <model name="arm" file="../models/arx_x5/x5.xml"/>
+    <material name="pen_holder_brown" rgba="0.56 0.29 0.12 1" specular="0.16"/>
+  </asset>
+
+  <default>
+    <default class="pen_contact">
+      <!-- Include torsional friction so an off-center pinch can resist the pen's weight. -->
+      <geom condim="4" friction="1.8 0.045 0.0001" priority="1" solref="0.008 1" solimp="0.95 0.99 0.001"/>
+    </default>
+  </default>
+
+  <contact>
+    <!-- Enable rolling and torsional resistance at the pen-to-table contacts. -->
+    <pair geom1="table_top" geom2="pen_amber" condim="6" friction="1 1 0.005 0.001 0.001"/>
+    <pair geom1="table_top" geom2="pen_purple" condim="6" friction="1 1 0.005 0.001 0.001"/>
+    <pair geom1="table_top" geom2="pen_cyan" condim="6" friction="1 1 0.005 0.001 0.001"/>
+    <!-- Let the holder slide on the table under a lateral push. -->
+    <pair geom1="table_top" geom2="bin_pen_holder_brown_floor" condim="3" friction="0.3 0.3 0.005 0.0001 0.0001"/>
+  </contact>
+
+  <worldbody>
+    <!-- Open octagonal holder with an 80 mm clear opening and 106 mm inner depth. -->
+    <body name="bin_pen_holder_brown" pos="-0.13 0.23 0.765">
+      <freejoint/>
+      <geom name="bin_pen_holder_brown_floor" type="cylinder" size="0.047 0.004" pos="0 0 0.004"
+            material="pen_holder_brown" mass="0.08"/>
+      <geom name="bin_pen_holder_brown_wall_e" type="box" size="0.003 0.0178 0.054"
+            pos="0.043 0 0.060" material="pen_holder_brown" mass="0.015"/>
+      <geom name="bin_pen_holder_brown_wall_ne" type="box" size="0.003 0.0178 0.054"
+            pos="0.030406 0.030406 0.060" euler="0 0 0.785398" material="pen_holder_brown" mass="0.015"/>
+      <geom name="bin_pen_holder_brown_wall_n" type="box" size="0.003 0.0178 0.054"
+            pos="0 0.043 0.060" euler="0 0 1.570796" material="pen_holder_brown" mass="0.015"/>
+      <geom name="bin_pen_holder_brown_wall_nw" type="box" size="0.003 0.0178 0.054"
+            pos="-0.030406 0.030406 0.060" euler="0 0 2.356194" material="pen_holder_brown" mass="0.015"/>
+      <geom name="bin_pen_holder_brown_wall_w" type="box" size="0.003 0.0178 0.054"
+            pos="-0.043 0 0.060" material="pen_holder_brown" mass="0.015"/>
+      <geom name="bin_pen_holder_brown_wall_sw" type="box" size="0.003 0.0178 0.054"
+            pos="-0.030406 -0.030406 0.060" euler="0 0 0.785398" material="pen_holder_brown" mass="0.015"/>
+      <geom name="bin_pen_holder_brown_wall_s" type="box" size="0.003 0.0178 0.054"
+            pos="0 -0.043 0.060" euler="0 0 1.570796" material="pen_holder_brown" mass="0.015"/>
+      <geom name="bin_pen_holder_brown_wall_se" type="box" size="0.003 0.0178 0.054"
+            pos="0.030406 -0.030406 0.060" euler="0 0 2.356194" material="pen_holder_brown" mass="0.015"/>
+    </body>
+
+    <!-- Free bodies lie flat on the table with staggered centers and different headings. -->
+    <body name="pen_amber" pos="0.028 0.237 0.773" zaxis="-0.21823 -0.97590 0">
+      <freejoint/>
+      <geom name="pen_amber" class="pen_contact" type="cylinder" size="0.008 0.080" mass="0.020" rgba="0.92 0.67 0.14 1"/>
+    </body>
+    <body name="pen_purple" pos="0.111 0.376 0.775" zaxis="0.37092 -0.92866 0">
+      <freejoint/>
+      <geom name="pen_purple" class="pen_contact" type="cylinder" size="0.010 0.067" mass="0.025" rgba="0.54 0.12 0.74 1"/>
+    </body>
+    <body name="pen_cyan" pos="0.232 0.30 0.778" zaxis="0.83050 -0.55702 0">
+      <freejoint/>
+      <geom name="pen_cyan" class="pen_contact" type="cylinder" size="0.013 0.056" mass="0.030" rgba="0.18 0.75 0.86 1"/>
+    </body>
+  </worldbody>
+</mujoco>

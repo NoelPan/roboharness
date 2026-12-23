@@ -1,0 +1,63 @@
+{
+  "scene": "template",
+  "robot": null,
+  "viewer": false,
+  "realtime": false,
+  "renderer": null,
+  "locator_provider": {
+    "base_url": "https://api.openai.com/v1",
+    "api_key": "",
+    "model": "YOUR_LOCATOR_VISION_MODEL_ID",
+    "wire_api": "chat_completions",
+    "response_mode": "json_schema",
+    "output_token_parameter": "max_tokens",
+    "reasoning_effort": null,
+    "output_tokens": 1024,
+    "temperature": null,
+    "connect_timeout_s": 2.0,
+    "request_deadline_s": 20.0,
+    "max_transport_retries": 1,
+    "prompt_cache_key": null
+  },
+  "perception": {
+    "width": 640,
+    "height": 480,
+    "cube_size_m": 0.05,
+    "box_wall_thickness_m": 0.012,
+    "min_component_pixels": 25,
+    "table_top_z_m": 0.765,
+    "check_target_drift": false,
+    "max_target_drift_m": 0.008,
+    "verification_drift_m": 0.002,
+    "locate_noise_m": 0.0,
+    "snapshot_cache_size": 16,
+    "max_locator_requests": 12
+  },
+  "control": {
+    "max_payload_kg": 2.0,
+    "payload_gravity_compensation": true,
+    "workspace_min_m": [
+      -0.55,
+      -0.03,
+      0.77
+    ],
+    "workspace_max_m": [
+      0.55,
+      0.67,
+      1.25
+    ],
+    "max_joint_speed_rad_s": 1.95,
+    "max_joint_accel_rad_s2": 6.75,
+    "max_tcp_speed_m_s": 0.45,
+    "path_sample_joint_rad": 0.012,
+    "cartesian_waypoint_m": 0.012,
+    "angular_waypoint_deg": 6.0,
+    "tracking_tolerance_m": 0.002,
+    "tracking_tolerance_deg": 1.0,
+    "max_opening_speed_m_s": 0.14,
+    "max_joint_tracking_error_rad": 0.18,
+    "settle_timeout_s": 4.0,
+    "collision_penetration_m": 0.0008,
+    "carry_clearance_m": 0.115
+  }
+}

@@ -1,0 +1,55 @@
+<mujoco model="pour">
+  <include file="../tabletop.xml"/>
+  <option timestep="0.002"/>
+
+  <asset>
+    <model name="arm" file="../models/arx_x5/x5.xml"/>
+    <model name="red_coffee_mug" file="../models/libero/mjcf/turbosquid_objects/red_coffee_mug/red_coffee_mug.xml"/>
+    <model name="white_yellow_mug" file="../models/libero/mjcf/turbosquid_objects/white_yellow_mug/white_yellow_mug.xml"/>
+    <model name="porcelain_mug" file="../models/libero/mjcf/turbosquid_objects/porcelain_mug/porcelain_mug.xml"/>
+  </asset>
+
+  <default>
+    <default class="liquid_particle">
+      <!-- priority="1" keeps particle solref/friction from being overridden by the mug's stiffer contact parameters; condim="6" enables rolling resistance so spheres settle. -->
+      <geom type="sphere" size="0.0042" density="1000" rgba="0.08 0.46 0.86 1"
+            condim="6" priority="1" friction="0.06 0.001 0.0002" solref="0.008 1"/>
+    </default>
+  </default>
+
+  <worldbody>
+    <frame pos="-0.177 0.287 0.76784">
+      <attach model="red_coffee_mug" body="object" prefix="libero_red_coffee_mug_"/>
+    </frame>
+    <frame pos="0.026 0.352 0.766097">
+      <attach model="white_yellow_mug" body="object" prefix="libero_white_yellow_mug_"/>
+    </frame>
+    <frame pos="0.214 0.253 0.76361">
+      <attach model="porcelain_mug" body="object" prefix="libero_porcelain_mug_"/>
+    </frame>
+
+    <!-- 20 free particles start inside the red cup without wall overlap; gravity and contact drive transfer. -->
+    <frame pos="-0.1948 0.2845 0.7805">
+      <frame pos="-0.0129 -0.0086 0">
+        <replicate count="3" offset="0 0.0086 0" sep="_y">
+          <replicate count="1" offset="0.0086 0 0" sep="_x">
+            <body name="liquid_b">
+              <freejoint name="liquid_b_free"/>
+              <geom name="liquid_b_drop" class="liquid_particle"/>
+            </body>
+          </replicate>
+        </replicate>
+      </frame>
+      <frame pos="-0.0129 -0.0043 0.0086">
+        <replicate count="2" offset="0 0.0086 0" sep="_y">
+          <replicate count="1" offset="0.0086 0 0" sep="_x">
+            <body name="liquid_t">
+              <freejoint name="liquid_t_free"/>
+              <geom name="liquid_t_drop" class="liquid_particle"/>
+            </body>
+          </replicate>
+        </replicate>
+      </frame>
+    </frame>
+  </worldbody>
+</mujoco>

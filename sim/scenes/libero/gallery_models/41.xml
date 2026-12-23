@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="bbq_sauce">
+  <asset>
+    <texture file="../gallery_textures/5bf15b59bd5b9f9eff76.png" name="tex-bbq_sauce" type="2d" />
+    <material name="bbq_sauce" reflectance="0.5" texrepeat="1 1" texture="tex-bbq_sauce" texuniform="false" />
+    <mesh file="../../models/libero/stable_hope_objects/bbq_sauce/visual/bbq_sauce_vis.msh" name="bbq_sauce_vis" scale="0.03505721496 0.03505721496 0.03505721496" />
+  </asset>
+  <worldbody>
+    <body name="display_root">
+      <body name="object" pos="0 0 0">
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="mesh" mesh="bbq_sauce_vis" conaffinity="0" contype="0" group="1" material="bbq_sauce" name="geom_0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0 0 -0.1266612624" quat="0.00000 0.00530 0.00530 0.00000" size="0.06588024682 0.1069472701 0.1221083773" group="0" rgba="0 0 0 0" name="geom_1" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0 -0 0.05613707279" quat="0.00375 0.00375 -0.00375 -0.00375" size="0.06501519866 0.06642659303 0.08240721959" group="0" rgba="0 0 0 0" name="geom_2" contype="0" conaffinity="0" />
+        <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0 -0 0.1780178059" quat="0.00000 -0.00036 0.00749 -0.00000" size="0.05964279429 0.06082654441 0.06082654441" group="0" rgba="0 0 0 0" name="geom_3" contype="0" conaffinity="0" />
+      </body>
+    </body>
+  </worldbody>
+  <compiler autolimits="true" />
+</mujoco>

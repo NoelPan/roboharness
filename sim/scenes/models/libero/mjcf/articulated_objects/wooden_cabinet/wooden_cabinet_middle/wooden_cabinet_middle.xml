@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="wooden_cabinet_middle">
+  <asset>
+    <texture file="../../../../articulated_objects/wooden_cabinet/wooden_cabinet_middle/dark_fine_wood.png" name="tex-wooden_cabinet_middle" type="2d" />
+    <material name="wooden_cabinet_middle" reflectance="0.5" texrepeat="1 1" texture="tex-wooden_cabinet_middle" texuniform="false" />
+    <mesh file="../../../../articulated_objects/wooden_cabinet/wooden_cabinet_middle/visual/wooden_cabinet_middle_vis.msh" name="wooden_cabinet_middle_vis" scale="0.05 0.05 0.05" />
+  </asset>
+  <worldbody>
+    <body name="object" pos="0 0 0">
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="mesh" mesh="wooden_cabinet_middle_vis" conaffinity="0" contype="0" group="1" material="wooden_cabinet_middle" name="geom_0" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00334 -0.07524 0.11338" quat="0.50000 0.50000 -0.50000 -0.50000" size="0.00271 0.03427 0.10934" group="0" rgba="0 0 0 0" name="geom_1" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00334 0.09077 0.11387" quat="0.50000 0.50000 0.50000 0.50000" size="0.00356 0.03214 0.10679" group="0" rgba="0 0 0 0" name="geom_2" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00334 -0.06839 0.11387" quat="0.50000 0.50000 0.50000 0.50000" size="0.00356 0.03214 0.10679" group="0" rgba="0 0 0 0" name="geom_3" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.10894 0.01105 0.11387" quat="0.70711 0.70711 -0.00115 -0.00115" size="0.00241 0.03133 0.08148" group="0" rgba="0 0 0 0" name="geom_4" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="-0.10191 0.01105 0.11387" quat="0.70711 0.70711 -0.00115 -0.00115" size="0.00241 0.03165 0.08148" group="0" rgba="0 0 0 0" name="geom_5" />
+      <geom solimp="0.998 0.998 0.001" solref="0.001 1" density="100" friction="0.95 0.3 0.1" type="box" pos="0.00348 0.01048 0.08543" quat="0.70711 0.00000 0.70711 0.00000" size="0.00401 0.08095 0.10696" group="0" rgba="0 0 0 0" name="geom_6" />
+    </body>
+  </worldbody>
+  <compiler autolimits="true" />
+</mujoco>

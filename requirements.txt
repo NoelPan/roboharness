@@ -1,0 +1,6 @@
+mujoco>=4
+numpy>=2.2,<3
+Pillow>=11,<14
+httpx>=0.28,<1
+jsonschema>=4.23,<5
+prompt_toolkit>=3.0.51,<4

@@ -1,0 +1,28 @@
+{
+  "description": "按当前原生尺寸和日常物品直觉估计的质量，不是实物测量。杯和餐具按空容器，酱料和小酒瓶按含内容物估计。",
+  "inertia_method": "保持碰撞几何和质心位置，惯量随质量同比例缩放；只修改 mjcf 挂载版。",
+  "models": [
+    {"number": 9, "mass_kg": 0.04, "reason": "约 9 cm 的小金属抽屉把手"},
+    {"number": 11, "mass_kg": 0.04, "reason": "约 9 cm 的小金属抽屉把手"},
+    {"number": 13, "mass_kg": 0.04, "reason": "约 9 cm 的小金属抽屉把手"},
+    {"number": 41, "mass_kg": 0.15, "reason": "约 11 cm 高的小瓶酱料，包含包装和内容物"},
+    {"number": 46, "mass_kg": 0.25, "reason": "约 15 cm 长的小番茄酱瓶，包含包装和内容物"},
+    {"number": 56, "mass_kg": 0.60, "reason": "8 英寸不粘锅，包含锅体和长柄"},
+    {"number": 57, "mass_kg": 0.15, "reason": "直径约 9 cm 的空瓷烤盅"},
+    {"number": 58, "mass_kg": 0.16, "reason": "直径约 14 cm 的小瓷碟"},
+    {"number": 59, "mass_kg": 0.08, "reason": "直径约 8.5 cm 的空小碗"},
+    {"number": 61, "mass_kg": 0.08, "reason": "直径约 8.5 cm 的空小碗"},
+    {"number": 62, "mass_kg": 0.25, "reason": "约 14 cm 高的厚袖珍书"},
+    {"number": 63, "mass_kg": 0.45, "reason": "约 23 cm 宽的紧凑沥水架"},
+    {"number": 64, "mass_kg": 1.00, "reason": "约 44 cm 长的多格桌面收纳器"},
+    {"number": 68, "mass_kg": 0.35, "reason": "约 11.5 cm 高的空瓷马克杯"},
+    {"number": 69, "mass_kg": 0.45, "reason": "约 13.5 cm 高的空大咖啡杯"},
+    {"number": 70, "mass_kg": 0.30, "reason": "约 14 cm 的小型塑料/涂装收纳架"},
+    {"number": 71, "mass_kg": 0.40, "reason": "约 10.5 cm 高、带宽把手的空马克杯"},
+    {"number": 72, "mass_kg": 0.35, "reason": "约 16 cm 高的小玻璃酒瓶，包含内容物"},
+    {"number": 77, "mass_kg": 1.20, "reason": "约 26 cm 宽的桌面木柜框"},
+    {"number": 78, "mass_kg": 1.20, "reason": "约 26 cm 宽的桌面木架"},
+    {"number": 80, "mass_kg": 1.50, "reason": "约 35 cm 宽的双层桌面木架"},
+    {"number": 81, "mass_kg": 0.20, "reason": "约 12 cm 高的袖珍书"}
+  ]
+}

@@ -1,0 +1,44 @@
+<mujocoinclude>
+  <include file="models/libero/table_material.xml"/>
+  <compiler angle="radian"/>
+  <option timestep="0.004" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <size nuser_cam="2"/>
+  <statistic center="0 0.40 0.75" extent="1"/>
+  <visual>
+    <global offwidth="640" offheight="480" azimuth="135" elevation="-25"/>
+    <map znear="0.005" zfar="10"/>
+  </visual>
+
+  <worldbody>
+    <!-- A vertical shadow-casting light avoids ground shadow banding next to the table. -->
+    <light name="key" directional="true" pos="0 0.40 2.5" dir="0 0 -1"
+           diffuse="0.36 0.36 0.36" specular="0.10 0.10 0.10" castshadow="true"/>
+    <!-- Fill from the camera side lights the visible inner walls of open containers. -->
+    <light name="fill" directional="true" pos="-0.25 -0.45 2.2" dir="0.18 0.64 -1"
+           ambient="0.23 0.23 0.23" diffuse="0.36 0.36 0.36" castshadow="false"/>
+    <geom name="ground" type="plane" size="3 3 0.1" rgba="0.33 0.35 0.36 1"/>
+    <geom name="back_wall" type="box" size="2.5 0.03 1.4" pos="0 1.90 1.4"
+          rgba="0.70 0.71 0.71 1" contype="0" conaffinity="0"/>
+    <geom name="table_top" type="box" pos="0 0.40 0.74" size="0.7 0.55 0.025"
+          material="table_texture" friction="0.8 0.005 0.0001"/>
+    <geom name="table_support_left" type="box" pos="-0.57 0.40 0.3575" size="0.03 0.45 0.3575"
+          rgba="0.22 0.23 0.23 1"/>
+    <geom name="table_support_right" type="box" pos="0.57 0.40 0.3575" size="0.03 0.45 0.3575"
+          rgba="0.22 0.23 0.23 1"/>
+
+    <!-- Gemini 345Lg. The user fields store its near/far clipping planes in meters. -->
+    <camera name="cam_head" pos="0 0.04 1.308" euler="0.5235987756 0 0"
+            resolution="640 480" sensorsize="0.022212 0.014266" focal="0.01 0.01" user="0.005 10"/>
+    <frame pos="-0.30 0.0 0.765" quat="1 0 0 1">
+      <attach model="arm" body="base_link" prefix="left_"/>
+    </frame>
+    <frame pos="0.30 0.0 0.765" quat="1 0 0 1">
+      <attach model="arm" body="base_link" prefix="right_"/>
+    </frame>
+  </worldbody>
+
+  <keyframe>
+    <key name="home" qpos="-0.15 1.56 1.73 -1.55 0 0 0.03 0.03    0.15 1.56 1.73 -1.55 0 0 0.03 0.03"
+                     ctrl="-0.15 1.56 1.73 -1.55 0 0 0.03         0.15 1.56 1.73 -1.55 0 0 0.03"/>
+  </keyframe>
+</mujocoinclude>

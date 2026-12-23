@@ -1,0 +1,912 @@
+{
+  "scene": "sim/scenes/libero/gallery.xml",
+  "columns": 8,
+  "rows": 11,
+  "table_size_m": [
+    8.4,
+    11.4,
+    0.1
+  ],
+  "table_top_z_m": 0.9,
+  "number_by_source": {
+    "articulated_objects/basin_faucet.xml": 1,
+    "articulated_objects/flat_stove/stove_knob_base/stove_knob_base.xml": 2,
+    "articulated_objects/flat_stove/stove_knob_button/stove_knob_button.xml": 3,
+    "articulated_objects/short_cabinet/base/base.xml": 4,
+    "articulated_objects/short_cabinet/base/base_vis.xml": 5,
+    "articulated_objects/short_cabinet.xml": 6,
+    "articulated_objects/white_cabinet.xml": 7,
+    "articulated_objects/wooden_cabinet/wooden_cabinet_bottom/wooden_cabinet_bottom.xml": 8,
+    "articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.xml": 9,
+    "articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.xml": 10,
+    "articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.xml": 11,
+    "articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.xml": 12,
+    "articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.xml": 13,
+    "articulated_objects/wooden_cabinet.xml": 14,
+    "scenes/black_book/black_book.xml": 15,
+    "scenes/coffee_table_seats/coffee_table_seats.xml": 16,
+    "scenes/desk/desk.xml": 17,
+    "scenes/floor_lamp/floor_lamp.xml": 18,
+    "scenes/fridge/fridge.xml": 19,
+    "scenes/kitchen_background/kitchen_background.xml": 20,
+    "scenes/kitchen_background_pot/kitchen_background_pot.xml": 21,
+    "scenes/kitchen_background_stove/kitchen_background_stove.xml": 22,
+    "scenes/libero_coffee_table_base_style.xml": 23,
+    "scenes/libero_coffee_table_blue_style.xml": 24,
+    "scenes/libero_floor_base_style.xml": 25,
+    "scenes/libero_floor_blue_style.xml": 26,
+    "scenes/libero_floor_coffee_style.xml": 27,
+    "scenes/libero_kitchen_tabletop_base_style.xml": 28,
+    "scenes/libero_living_room_tabletop_base_style.xml": 29,
+    "scenes/libero_study_base_style.xml": 30,
+    "scenes/libero_tabletop_base_style.xml": 31,
+    "scenes/libero_tabletop_blue_style.xml": 32,
+    "scenes/living_room/living_room.xml": 33,
+    "scenes/living_room_table/living_room_table.xml": 34,
+    "scenes/office_book_shelf/office_book_shelf.xml": 35,
+    "scenes/plant/plant.xml": 36,
+    "scenes/short_coffee_table/short_coffee_table.xml": 37,
+    "scenes/study_background/study_background.xml": 38,
+    "scenes/study_wall_painting/study_wall_painting.xml": 39,
+    "stable_hope_objects/alphabet_soup/alphabet_soup.xml": 40,
+    "stable_hope_objects/bbq_sauce/bbq_sauce.xml": 41,
+    "stable_hope_objects/butter/butter.xml": 42,
+    "stable_hope_objects/chocolate_pudding/chocolate_pudding.xml": 43,
+    "stable_hope_objects/cookies/cookies.xml": 44,
+    "stable_hope_objects/cream_cheese/cream_cheese.xml": 45,
+    "stable_hope_objects/ketchup/ketchup.xml": 46,
+    "stable_hope_objects/macaroni_and_cheese/macaroni_and_cheese.xml": 47,
+    "stable_hope_objects/milk/milk.xml": 48,
+    "stable_hope_objects/new_salad_dressing/new_salad_dressing.xml": 49,
+    "stable_hope_objects/orange_juice/orange_juice.xml": 50,
+    "stable_hope_objects/popcorn/popcorn.xml": 51,
+    "stable_hope_objects/salad_dressing/salad_dressing.xml": 52,
+    "stable_hope_objects/tomato_sauce/tomato_sauce.xml": 53,
+    "stable_scanned_objects/akita_black_bowl/akita_black_bowl.xml": 54,
+    "stable_scanned_objects/basket/basket.xml": 55,
+    "stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.xml": 56,
+    "stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.xml": 57,
+    "stable_scanned_objects/plate/plate.xml": 58,
+    "stable_scanned_objects/red_bowl/red_bowl.xml": 59,
+    "stable_scanned_objects/simple_rack/simple_rack.xml": 60,
+    "stable_scanned_objects/white_bowl/white_bowl.xml": 61,
+    "turbosquid_objects/black_book/black_book.xml": 62,
+    "turbosquid_objects/bowl_drainer/bowl_drainer.xml": 63,
+    "turbosquid_objects/desk_caddy/desk_caddy.xml": 64,
+    "turbosquid_objects/dining_set_group/dining_set_group.xml": 65,
+    "turbosquid_objects/moka_pot/moka_pot.xml": 66,
+    "turbosquid_objects/moka_pot/moka_pot_handle.xml": 67,
+    "turbosquid_objects/porcelain_mug/porcelain_mug.xml": 68,
+    "turbosquid_objects/red_coffee_mug/red_coffee_mug.xml": 69,
+    "turbosquid_objects/white_storage_box/white_storage_box.xml": 70,
+    "turbosquid_objects/white_yellow_mug/white_yellow_mug.xml": 71,
+    "turbosquid_objects/wine_bottle/wine_bottle.xml": 72,
+    "turbosquid_objects/wine_rack/wine_rack.xml": 73,
+    "turbosquid_objects/wine_rack/wine_rack_planes.xml": 74,
+    "turbosquid_objects/wine_rack/wine_rack_stand.xml": 75,
+    "turbosquid_objects/wine_rack_stand/wine_rack_stand.xml": 76,
+    "turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.xml": 77,
+    "turbosquid_objects/wooden_shelf/wooden_shelf.xml": 78,
+    "turbosquid_objects/wooden_tray/wooden_tray.xml": 79,
+    "turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.xml": 80,
+    "turbosquid_objects/yellow_book/yellow_book.xml": 81
+  },
+  "models": [
+    {
+      "number": 9,
+      "row": 2,
+      "column": 1,
+      "name": "木柜下层把手",
+      "source_xml": "articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.xml",
+      "attachment": {
+        "xml": "mjcf/articulated_objects/wooden_cabinet/wooden_cabinet_bottom_handle/wooden_cabinet_bottom_handle.xml",
+        "body": "object",
+        "placement": "fixed",
+        "collision_bounds_m": [
+          [
+            -0.04723,
+            -0.10931,
+            0.03297
+          ],
+          [
+            0.041670000000000006,
+            -0.07291,
+            0.04931000000000001
+          ]
+        ],
+        "mass_kg": 0.04,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.005839237413052475,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 9 cm 的小金属抽屉把手"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/09.xml",
+      "display_scale": 5.8582702905123
+    },
+    {
+      "number": 10,
+      "row": 2,
+      "column": 2,
+      "name": "木柜中层抽屉",
+      "source_xml": "articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.xml",
+      "attachment": {
+        "xml": "mjcf/articulated_objects/wooden_cabinet/wooden_cabinet_middle/wooden_cabinet_middle.xml",
+        "body": "object",
+        "placement": "fixed",
+        "collision_bounds_m": [
+          [
+            -0.10600000000000001,
+            -0.07795,
+            0.07910999999999999
+          ],
+          [
+            0.11268,
+            0.09433,
+            0.14765
+          ]
+        ],
+        "mass_kg": 0.4292474375894264,
+        "internal_joints": 0
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/10.xml",
+      "display_scale": 2.3414573844266475
+    },
+    {
+      "number": 11,
+      "row": 2,
+      "column": 3,
+      "name": "木柜中层把手",
+      "source_xml": "articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.xml",
+      "attachment": {
+        "xml": "mjcf/articulated_objects/wooden_cabinet/wooden_cabinet_middle_handle/wooden_cabinet_middle_handle.xml",
+        "body": "object",
+        "placement": "fixed",
+        "collision_bounds_m": [
+          [
+            -0.04723,
+            -0.10931,
+            0.10224
+          ],
+          [
+            0.041670000000000006,
+            -0.07291,
+            0.11857999999999999
+          ]
+        ],
+        "mass_kg": 0.04,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.005839237816975472,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 9 cm 的小金属抽屉把手"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/11.xml",
+      "display_scale": 5.858270282469237
+    },
+    {
+      "number": 12,
+      "row": 2,
+      "column": 4,
+      "name": "木柜上层抽屉",
+      "source_xml": "articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.xml",
+      "attachment": {
+        "xml": "mjcf/articulated_objects/wooden_cabinet/wooden_cabinet_top/wooden_cabinet_top.xml",
+        "body": "object",
+        "placement": "fixed",
+        "collision_bounds_m": [
+          [
+            -0.10600000000000001,
+            -0.07795,
+            0.14882
+          ],
+          [
+            0.11268,
+            0.09433,
+            0.21736
+          ]
+        ],
+        "mass_kg": 0.4292473956588695,
+        "internal_joints": 0
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/12.xml",
+      "display_scale": 2.341457359943382
+    },
+    {
+      "number": 13,
+      "row": 2,
+      "column": 5,
+      "name": "木柜上层把手",
+      "source_xml": "articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.xml",
+      "attachment": {
+        "xml": "mjcf/articulated_objects/wooden_cabinet/wooden_cabinet_top_handle/wooden_cabinet_top_handle.xml",
+        "body": "object",
+        "placement": "fixed",
+        "collision_bounds_m": [
+          [
+            -0.04723,
+            -0.10931,
+            0.17576
+          ],
+          [
+            0.041670000000000006,
+            -0.07291,
+            0.19210000000000002
+          ]
+        ],
+        "mass_kg": 0.04,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.005839237843120093,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 9 cm 的小金属抽屉把手"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/13.xml",
+      "display_scale": 5.8582703030309915
+    },
+    {
+      "number": 14,
+      "row": 2,
+      "column": 6,
+      "name": "完整木柜",
+      "source_xml": "articulated_objects/wooden_cabinet.xml",
+      "attachment": {
+        "xml": "mjcf/articulated_objects/wooden_cabinet.xml",
+        "body": "object",
+        "placement": "fixed",
+        "collision_bounds_m": [
+          [
+            -0.12335000000000002,
+            -0.10931,
+            0.004586809838061778
+          ],
+          [
+            0.13123,
+            0.11170429438331654,
+            0.22299
+          ]
+        ],
+        "mass_kg": 11.240919581288528,
+        "internal_joints": 3
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/14.xml",
+      "display_scale": 2.027868711065256
+    },
+    {
+      "number": 15,
+      "row": 2,
+      "column": 7,
+      "name": "黑书背景版",
+      "source_xml": "scenes/black_book/black_book.xml",
+      "attachment": {
+        "xml": "mjcf/scenes/black_book/black_book.xml",
+        "body": "object",
+        "placement": "fixed",
+        "collision_bounds_m": [
+          [
+            -0.03886196543149997,
+            -0.17177199146455888,
+            -3.42382891654891e-06
+          ],
+          [
+            0.03662302824228787,
+            0.11155454402187079,
+            0.3454994330960479
+          ]
+        ],
+        "mass_kg": 2.5073805999264387,
+        "internal_joints": 0
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/15.xml",
+      "display_scale": 1.50508248973774
+    },
+    {
+      "number": 41,
+      "row": 6,
+      "column": 1,
+      "name": "烧烤酱",
+      "source_xml": "stable_hope_objects/bbq_sauce/bbq_sauce.xml",
+      "attachment": {
+        "xml": "mjcf/stable_hope_objects/bbq_sauce/bbq_sauce.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.023490000000000007,
+            -0.014554791506979409,
+            -0.05464000000000001
+          ],
+          [
+            0.023490000000000007,
+            0.014554791506979409,
+            0.05246000000000001
+          ]
+        ],
+        "mass_kg": 0.15,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.012180310340799999,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 11 cm 高的小瓶酱料，包含包装和内容物"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/41.xml",
+      "display_scale": 4.552885060334534
+    },
+    {
+      "number": 46,
+      "row": 6,
+      "column": 6,
+      "name": "番茄酱瓶",
+      "source_xml": "stable_hope_objects/ketchup/ketchup.xml",
+      "attachment": {
+        "xml": "mjcf/stable_hope_objects/ketchup/ketchup.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.02766,
+            -0.07242000000000001,
+            -0.01763
+          ],
+          [
+            0.02856,
+            0.07319,
+            0.019129999999999998
+          ]
+        ],
+        "mass_kg": 0.25,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.023216825221600002,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 15 cm 长的小番茄酱瓶，包含包装和内容物"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/46.xml",
+      "display_scale": 3.4991442375125854
+    },
+    {
+      "number": 56,
+      "row": 7,
+      "column": 8,
+      "name": "平底锅",
+      "source_xml": "stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.xml",
+      "attachment": {
+        "xml": "mjcf/stable_scanned_objects/chefmate_8_frypan/chefmate_8_frypan.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.0968178347049557,
+            -0.10323391082858263,
+            0.0007999999999999995
+          ],
+          [
+            0.25931066998079205,
+            0.10114782716954443,
+            0.05871553009624521
+          ]
+        ],
+        "mass_kg": 0.6,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.05024708664640001,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "8 英寸不粘锅，包含锅体和长柄"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/56.xml",
+      "display_scale": 1.4611707660710345
+    },
+    {
+      "number": 57,
+      "row": 8,
+      "column": 1,
+      "name": "瓷烤盅",
+      "source_xml": "stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.xml",
+      "attachment": {
+        "xml": "mjcf/stable_scanned_objects/glazed_rim_porcelain_ramekin/glazed_rim_porcelain_ramekin.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.04466894851995902,
+            -0.04442827175636373,
+            0.0006550493635857774
+          ],
+          [
+            0.04465087146491625,
+            0.0446650424449321,
+            0.04266495063641422
+          ]
+        ],
+        "mass_kg": 0.15,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.009659550681600003,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "直径约 9 cm 的空瓷烤盅"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/57.xml",
+      "display_scale": 5.863845948798354
+    },
+    {
+      "number": 58,
+      "row": 8,
+      "column": 2,
+      "name": "盘子",
+      "source_xml": "stable_scanned_objects/plate/plate.xml",
+      "attachment": {
+        "xml": "mjcf/stable_scanned_objects/plate/plate.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.06799319077995433,
+            -0.06838732289917904,
+            -0.002513184865432291
+          ],
+          [
+            0.06962803125361858,
+            0.06908258911734327,
+            0.016433184865432292
+          ]
+        ],
+        "mass_kg": 0.16,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.011522081577600004,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "直径约 14 cm 的小瓷碟"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/58.xml",
+      "display_scale": 3.788817308122169
+    },
+    {
+      "number": 59,
+      "row": 8,
+      "column": 3,
+      "name": "红碗",
+      "source_xml": "stable_scanned_objects/red_bowl/red_bowl.xml",
+      "attachment": {
+        "xml": "mjcf/stable_scanned_objects/red_bowl/red_bowl.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.04077663612962816,
+            -0.04085944838821587,
+            0.0005599999999999993
+          ],
+          [
+            0.040492299080554,
+            0.0402618620326125,
+            0.03505235307842535
+          ]
+        ],
+        "mass_kg": 0.08,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.0020858107136,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "直径约 8.5 cm 的空小碗"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/59.xml",
+      "display_scale": 6.1262597867754485
+    },
+    {
+      "number": 61,
+      "row": 8,
+      "column": 5,
+      "name": "白碗",
+      "source_xml": "stable_scanned_objects/white_bowl/white_bowl.xml",
+      "attachment": {
+        "xml": "mjcf/stable_scanned_objects/white_bowl/white_bowl.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.04077663612962816,
+            -0.04085944838821587,
+            0.0005599999999999993
+          ],
+          [
+            0.040492299080554,
+            0.0402618620326125,
+            0.03505235307842535
+          ]
+        ],
+        "mass_kg": 0.08,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.0020858107136,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "直径约 8.5 cm 的空小碗"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/61.xml",
+      "display_scale": 6.1262597867754485
+    },
+    {
+      "number": 62,
+      "row": 8,
+      "column": 6,
+      "name": "黑书",
+      "source_xml": "turbosquid_objects/black_book/black_book.xml",
+      "attachment": {
+        "xml": "mjcf/turbosquid_objects/black_book/black_book.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.01481,
+            -0.06734,
+            0.0021700000000000053
+          ],
+          [
+            0.01387,
+            0.04304,
+            0.13657
+          ]
+        ],
+        "mass_kg": 0.25,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.04254698649600001,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 14 cm 高的厚袖珍书"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/62.xml",
+      "display_scale": 3.7627061835531093
+    },
+    {
+      "number": 63,
+      "row": 8,
+      "column": 7,
+      "name": "沥水架",
+      "source_xml": "turbosquid_objects/bowl_drainer/bowl_drainer.xml",
+      "attachment": {
+        "xml": "mjcf/turbosquid_objects/bowl_drainer/bowl_drainer.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.10067366267185392,
+            -0.11087144141024843,
+            -0.00602
+          ],
+          [
+            0.10394581324431088,
+            0.12159795517743606,
+            0.13810476415877435
+          ]
+        ],
+        "mass_kg": 0.45,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.1751944925808,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 23 cm 宽的紧凑沥水架"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/63.xml",
+      "display_scale": 2.2373379315061253
+    },
+    {
+      "number": 64,
+      "row": 8,
+      "column": 8,
+      "name": "桌面收纳盒",
+      "source_xml": "turbosquid_objects/desk_caddy/desk_caddy.xml",
+      "attachment": {
+        "xml": "mjcf/turbosquid_objects/desk_caddy/desk_caddy.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.0755,
+            -0.21688,
+            0.0013899999999999997
+          ],
+          [
+            0.0755,
+            0.21688,
+            0.16829
+          ]
+        ],
+        "mass_kg": 1.0,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.277963370932,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 44 cm 长的多格桌面收纳器"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/64.xml",
+      "display_scale": 1.1817751925883722
+    },
+    {
+      "number": 68,
+      "row": 9,
+      "column": 4,
+      "name": "白瓷杯",
+      "source_xml": "turbosquid_objects/porcelain_mug/porcelain_mug.xml",
+      "attachment": {
+        "xml": "mjcf/turbosquid_objects/porcelain_mug/porcelain_mug.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.06467470164139208,
+            -0.0494364767489722,
+            0.002389999999999999
+          ],
+          [
+            0.05996568594090879,
+            0.04685755332143432,
+            0.10846
+          ]
+        ],
+        "mass_kg": 0.35,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.0164630040816,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 11.5 cm 高的空瓷马克杯"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/68.xml",
+      "display_scale": 3.977359468644775
+    },
+    {
+      "number": 69,
+      "row": 9,
+      "column": 5,
+      "name": "红咖啡杯",
+      "source_xml": "turbosquid_objects/red_coffee_mug/red_coffee_mug.xml",
+      "attachment": {
+        "xml": "mjcf/turbosquid_objects/red_coffee_mug/red_coffee_mug.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.06073788970395786,
+            -0.04721656287860165,
+            -0.0018392119527246564
+          ],
+          [
+            0.06216735336933461,
+            0.04597882809580345,
+            0.13083921195272466
+          ]
+        ],
+        "mass_kg": 0.45,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.029353212985599998,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 13.5 cm 高的空大咖啡杯"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/69.xml",
+      "display_scale": 3.853678639295533
+    },
+    {
+      "number": 70,
+      "row": 9,
+      "column": 6,
+      "name": "白色收纳盒",
+      "source_xml": "turbosquid_objects/white_storage_box/white_storage_box.xml",
+      "attachment": {
+        "xml": "mjcf/turbosquid_objects/white_storage_box/white_storage_box.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.07021000000000001,
+            -0.0583,
+            0.0018296157409181998
+          ],
+          [
+            0.07049,
+            0.0583,
+            0.14203038425908182
+          ]
+        ],
+        "mass_kg": 0.3,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.07686178719999999,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 14 cm 的小型塑料/涂装收纳架"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/70.xml",
+      "display_scale": 3.659204542611135
+    },
+    {
+      "number": 71,
+      "row": 9,
+      "column": 7,
+      "name": "白黄马克杯",
+      "source_xml": "turbosquid_objects/white_yellow_mug/white_yellow_mug.xml",
+      "attachment": {
+        "xml": "mjcf/turbosquid_objects/white_yellow_mug/white_yellow_mug.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.07127798457642881,
+            -0.05295224615641338,
+            -9.72932738407626e-05
+          ],
+          [
+            0.06844899002725655,
+            0.05310948336105641,
+            0.10311604927351606
+          ]
+        ],
+        "mass_kg": 0.4,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.030911785163199982,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 10.5 cm 高、带宽把手的空马克杯"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/71.xml",
+      "display_scale": 3.761846162844402
+    },
+    {
+      "number": 72,
+      "row": 9,
+      "column": 8,
+      "name": "葡萄酒瓶",
+      "source_xml": "turbosquid_objects/wine_bottle/wine_bottle.xml",
+      "attachment": {
+        "xml": "mjcf/turbosquid_objects/wine_bottle/wine_bottle.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.020661205590184167,
+            -0.02204869694202246,
+            0.0011099999999999999
+          ],
+          [
+            0.021930511959868025,
+            0.02219083041010353,
+            0.15804
+          ]
+        ],
+        "mass_kg": 0.35,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.015394148066399988,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 16 cm 高的小玻璃酒瓶，包含内容物"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/72.xml",
+      "display_scale": 3.275250228801369
+    },
+    {
+      "number": 77,
+      "row": 10,
+      "column": 5,
+      "name": "木柜柜体",
+      "source_xml": "turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.xml",
+      "attachment": {
+        "xml": "mjcf/turbosquid_objects/wooden_cabinet_base/wooden_cabinet_base.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.12464920209150239,
+            -0.07917,
+            0.004586809838061778
+          ],
+          [
+            0.1317692020915024,
+            0.11170429438331654,
+            0.22162532653741687
+          ]
+        ],
+        "mass_kg": 1.2,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.18357081441120002,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 26 cm 宽的桌面木柜框"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/77.xml",
+      "display_scale": 2.0278687110652562
+    },
+    {
+      "number": 78,
+      "row": 10,
+      "column": 6,
+      "name": "木架",
+      "source_xml": "turbosquid_objects/wooden_shelf/wooden_shelf.xml",
+      "attachment": {
+        "xml": "mjcf/turbosquid_objects/wooden_shelf/wooden_shelf.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.12464920209150239,
+            -0.07917,
+            0.004586809838061778
+          ],
+          [
+            0.1317692020915024,
+            0.11170429438331654,
+            0.22162532653741687
+          ]
+        ],
+        "mass_kg": 1.2,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.18357081441120002,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 26 cm 宽的桌面木架"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/78.xml",
+      "display_scale": 2.0278687110652562
+    },
+    {
+      "number": 80,
+      "row": 10,
+      "column": 8,
+      "name": "双层木架",
+      "source_xml": "turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.xml",
+      "attachment": {
+        "xml": "mjcf/turbosquid_objects/wooden_two_layer_shelf/wooden_two_layer_shelf.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.17078143542604704,
+            -0.07917,
+            0.00019999999999997797
+          ],
+          [
+            0.18074143542604706,
+            0.11170306399258713,
+            0.21061894326279726
+          ]
+        ],
+        "mass_kg": 1.5,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.20633162883999995,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 35 cm 宽的双层桌面木架"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/80.xml",
+      "display_scale": 1.4832575499233571
+    },
+    {
+      "number": 81,
+      "row": 11,
+      "column": 1,
+      "name": "黄书",
+      "source_xml": "turbosquid_objects/yellow_book/yellow_book.xml",
+      "attachment": {
+        "xml": "mjcf/turbosquid_objects/yellow_book/yellow_book.xml",
+        "body": "object",
+        "placement": "movable",
+        "collision_bounds_m": [
+          [
+            -0.01013,
+            -0.04879,
+            0.0019699999999999926
+          ],
+          [
+            0.013409999999999998,
+            0.048949999999999994,
+            0.12420999999999999
+          ]
+        ],
+        "mass_kg": 0.2,
+        "internal_joints": 0,
+        "upstream_mass_kg": 0.0281249743104,
+        "mass_origin": "local intuitive estimate",
+        "mass_profile": "mass_profile.json",
+        "mass_reason": "约 12 cm 高的袖珍书"
+      },
+      "display_xml": "sim/scenes/libero/gallery_models/81.xml",
+      "display_scale": 4.212040552719306
+    }
+  ]
+}

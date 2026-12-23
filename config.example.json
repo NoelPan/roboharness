@@ -1,0 +1,33 @@
+{
+  "provider": {
+    "base_url": "https://api.openai.com/v1",
+    "api_key": "",
+    "model": "YOUR_MAIN_MODEL_ID",
+    "wire_api": "chat_completions",
+    "response_mode": "json_object",
+    "output_token_parameter": "max_tokens",
+    "reasoning_effort": null,
+    "output_tokens": 1024,
+    "temperature": null,
+    "connect_timeout_s": 2.0,
+    "request_deadline_s": 20.0,
+    "max_transport_retries": 1,
+    "prompt_cache_key": null,
+    "max_inflight_per_episode": 1
+  },
+  "runtime": {
+    "max_decisions": 128,
+    "task_deadline_s": 300.0,
+    "action_mode": "tool_calling"
+  },
+  "tools": {
+    "get_info": true,
+    "measure": true,
+    "wait": true,
+    "update_plan": false,
+    "edit_skill": false
+  },
+  "bridge": {
+    "type": "mujoco"
+  }
+}
